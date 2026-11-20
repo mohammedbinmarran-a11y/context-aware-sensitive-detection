@@ -1,0 +1,1573 @@
+{
+  "summary": {
+    "ai4privacy_test": {
+      "regex": {
+        "binary": {
+          "accuracy": 0.551994301994302,
+          "precision": 0.996276991809382,
+          "recall": 0.415527950310559,
+          "f1": 0.5864562787639711,
+          "confusion": [
+            [
+              987,
+              5
+            ],
+            [
+              1882,
+              1338
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.4375559935495431,
+          "macro_f1": 0.343773208158004,
+          "per_category_f1": {
+            "personal": 0.31613611416026344,
+            "financial": 0.7390993566833453,
+            "identity": 0.8290598290598291,
+            "location": 0.0,
+            "employment": 0.0,
+            "authentication": 0.17834394904458598
+          }
+        },
+        "span": {
+          "precision": 0.7992073976221928,
+          "recall": 0.21472937000887313,
+          "f1": 0.33850888236116944,
+          "per_category": {
+            "personal": {
+              "precision": 0.4830508474576271,
+              "recall": 0.12114771519659936,
+              "f1": 0.19371282922684793,
+              "support": 1882
+            },
+            "financial": {
+              "precision": 0.9395017793594306,
+              "recall": 0.38344226579520696,
+              "f1": 0.5446106240330066,
+              "support": 1377
+            },
+            "identity": {
+              "precision": 0.9469026548672567,
+              "recall": 0.7133333333333334,
+              "f1": 0.8136882129277567,
+              "support": 600
+            },
+            "location": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 934
+            },
+            "employment": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 526
+            },
+            "authentication": {
+              "precision": 0.9285714285714286,
+              "recall": 0.08227848101265822,
+              "f1": 0.1511627906976744,
+              "support": 316
+            }
+          }
+        }
+      },
+      "tfidf_lr_base": {
+        "binary": {
+          "accuracy": 0.8855650522317189,
+          "precision": 0.9506254114549045,
+          "recall": 0.8968944099378882,
+          "f1": 0.9229785874081176,
+          "confusion": [
+            [
+              842,
+              150
+            ],
+            [
+              332,
+              2888
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.820921117099461,
+          "macro_f1": 0.7984358935990805,
+          "per_category_f1": {
+            "personal": 0.8079911209766926,
+            "financial": 0.8808535862477771,
+            "identity": 0.8930936613055819,
+            "location": 0.8034055727554179,
+            "employment": 0.8141783029001074,
+            "authentication": 0.5910931174089069
+          }
+        }
+      },
+      "tfidf_lr_ctx": {
+        "binary": {
+          "accuracy": 0.886039886039886,
+          "precision": 0.9491803278688524,
+          "recall": 0.8990683229813664,
+          "f1": 0.9234449760765551,
+          "confusion": [
+            [
+              837,
+              155
+            ],
+            [
+              325,
+              2895
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.8198924731182796,
+          "macro_f1": 0.7958494030322867,
+          "per_category_f1": {
+            "personal": 0.8079616660523405,
+            "financial": 0.882734236888627,
+            "identity": 0.8941398865784499,
+            "location": 0.7966101694915254,
+            "employment": 0.816414686825054,
+            "authentication": 0.5772357723577236
+          }
+        }
+      },
+      "distilroberta_base": {
+        "binary": {
+          "accuracy": 0.9919278252611586,
+          "precision": 0.9962616822429906,
+          "recall": 0.993167701863354,
+          "f1": 0.9947122861586314,
+          "confusion": [
+            [
+              980,
+              12
+            ],
+            [
+              22,
+              3198
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.9833712166527097,
+          "macro_f1": 0.9838293151650888,
+          "per_category_f1": {
+            "personal": 0.9788321167883212,
+            "financial": 0.9858035207268597,
+            "identity": 0.9914367269267365,
+            "location": 0.9861325115562404,
+            "employment": 0.9819724284199364,
+            "authentication": 0.9787985865724381
+          }
+        },
+        "span": {
+          "precision": 0.9426406926406926,
+          "recall": 0.9274179236912156,
+          "f1": 0.934967349494588,
+          "per_category": {
+            "personal": {
+              "precision": 0.9528655597214784,
+              "recall": 0.9452709883103082,
+              "f1": 0.9490530808215524,
+              "support": 1882
+            },
+            "financial": {
+              "precision": 0.8871595330739299,
+              "recall": 0.8278867102396514,
+              "f1": 0.8564988730277986,
+              "support": 1377
+            },
+            "identity": {
+              "precision": 0.9865319865319865,
+              "recall": 0.9766666666666667,
+              "f1": 0.981574539363484,
+              "support": 600
+            },
+            "location": {
+              "precision": 0.9637912673056444,
+              "recall": 0.9689507494646681,
+              "f1": 0.9663641217298451,
+              "support": 934
+            },
+            "employment": {
+              "precision": 0.9431192660550459,
+              "recall": 0.9771863117870723,
+              "f1": 0.9598506069094305,
+              "support": 526
+            },
+            "authentication": {
+              "precision": 0.9617834394904459,
+              "recall": 0.9556962025316456,
+              "f1": 0.9587301587301587,
+              "support": 316
+            }
+          }
+        },
+        "ms_per_sentence": 32.337545159875155,
+        "span_gated": {
+          "precision": 0.9434916049828489,
+          "recall": 0.9274179236912156,
+          "f1": 0.9353857168426705,
+          "per_category": {
+            "personal": {
+              "precision": 0.9554242749731472,
+              "recall": 0.9452709883103082,
+              "f1": 0.9503205128205129,
+              "support": 1882
+            },
+            "financial": {
+              "precision": 0.8871595330739299,
+              "recall": 0.8278867102396514,
+              "f1": 0.8564988730277986,
+              "support": 1377
+            },
+            "identity": {
+              "precision": 0.9865319865319865,
+              "recall": 0.9766666666666667,
+              "f1": 0.981574539363484,
+              "support": 600
+            },
+            "location": {
+              "precision": 0.9637912673056444,
+              "recall": 0.9689507494646681,
+              "f1": 0.9663641217298451,
+              "support": 934
+            },
+            "employment": {
+              "precision": 0.9431192660550459,
+              "recall": 0.9771863117870723,
+              "f1": 0.9598506069094305,
+              "support": 526
+            },
+            "authentication": {
+              "precision": 0.9617834394904459,
+              "recall": 0.9556962025316456,
+              "f1": 0.9587301587301587,
+              "support": 316
+            }
+          }
+        },
+        "span_gated_overlap": {
+          "precision": 0.9763495215742913,
+          "recall": 0.9792369121561668,
+          "f1": 0.9777910852733371
+        }
+      },
+      "distilroberta_ctx": {
+        "binary": {
+          "accuracy": 0.9905033238366572,
+          "precision": 0.9962546816479401,
+          "recall": 0.991304347826087,
+          "f1": 0.9937733499377335,
+          "confusion": [
+            [
+              980,
+              12
+            ],
+            [
+              28,
+              3192
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.9820316243411595,
+          "macro_f1": 0.9825561973535836,
+          "per_category_f1": {
+            "personal": 0.9781021897810219,
+            "financial": 0.9840909090909091,
+            "identity": 0.9923954372623575,
+            "location": 0.9821843532145623,
+            "employment": 0.979765708200213,
+            "authentication": 0.9787985865724381
+          }
+        },
+        "span": {
+          "precision": 0.9403147042864894,
+          "recall": 0.9226264418811002,
+          "f1": 0.9313865997850233,
+          "per_category": {
+            "personal": {
+              "precision": 0.9572279371954521,
+              "recall": 0.9394261424017003,
+              "f1": 0.9482434969160632,
+              "support": 1882
+            },
+            "financial": {
+              "precision": 0.8862042088854248,
+              "recall": 0.8257080610021786,
+              "f1": 0.8548872180451127,
+              "support": 1377
+            },
+            "medical": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "identity": {
+              "precision": 0.9750415973377704,
+              "recall": 0.9766666666666667,
+              "f1": 0.9758534554537885,
+              "support": 600
+            },
+            "location": {
+              "precision": 0.952076677316294,
+              "recall": 0.9571734475374732,
+              "f1": 0.9546182594767753,
+              "support": 934
+            },
+            "employment": {
+              "precision": 0.948051948051948,
+              "recall": 0.9714828897338403,
+              "f1": 0.9596244131455399,
+              "support": 526
+            },
+            "authentication": {
+              "precision": 0.9528301886792453,
+              "recall": 0.9588607594936709,
+              "f1": 0.9558359621451104,
+              "support": 316
+            }
+          }
+        },
+        "ms_per_sentence": 17.81514465299427,
+        "span_gated": {
+          "precision": 0.9418372893640152,
+          "recall": 0.9224489795918367,
+          "f1": 0.9320423166577012,
+          "per_category": {
+            "personal": {
+              "precision": 0.9587852494577006,
+              "recall": 0.9394261424017003,
+              "f1": 0.9490069779924852,
+              "support": 1882
+            },
+            "financial": {
+              "precision": 0.88828125,
+              "recall": 0.8257080610021786,
+              "f1": 0.8558524651863003,
+              "support": 1377
+            },
+            "medical": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "identity": {
+              "precision": 0.9750415973377704,
+              "recall": 0.9766666666666667,
+              "f1": 0.9758534554537885,
+              "support": 600
+            },
+            "location": {
+              "precision": 0.9520255863539445,
+              "recall": 0.9561027837259101,
+              "f1": 0.954059829059829,
+              "support": 934
+            },
+            "employment": {
+              "precision": 0.949814126394052,
+              "recall": 0.9714828897338403,
+              "f1": 0.9605263157894738,
+              "support": 526
+            },
+            "authentication": {
+              "precision": 0.9558359621451105,
+              "recall": 0.9588607594936709,
+              "f1": 0.957345971563981,
+              "support": 316
+            }
+          }
+        },
+        "span_gated_overlap": {
+          "precision": 0.9769885848885668,
+          "recall": 0.9783496007098491,
+          "f1": 0.977668619130745
+        }
+      }
+    },
+    "contextual_test": {
+      "regex": {
+        "binary": {
+          "accuracy": 0.546875,
+          "precision": 0.5635593220338984,
+          "recall": 0.415625,
+          "f1": 0.4784172661870504,
+          "confusion": [
+            [
+              217,
+              103
+            ],
+            [
+              187,
+              133
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.4784172661870504,
+          "macro_f1": 0.3573774337321135,
+          "per_category_f1": {
+            "personal": 0.5,
+            "financial": 0.6666666666666666,
+            "medical": 0.0,
+            "identity": 0.7142857142857143,
+            "location": 0.0,
+            "employment": 0.0,
+            "authentication": 0.6206896551724138
+          }
+        },
+        "span": {
+          "precision": 0.5371900826446281,
+          "recall": 0.40625,
+          "f1": 0.4626334519572953,
+          "per_category": {
+            "personal": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5,
+              "support": 80
+            },
+            "financial": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 40
+            },
+            "medical": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "identity": {
+              "precision": 0.5,
+              "recall": 0.8,
+              "f1": 0.6153846153846154,
+              "support": 40
+            },
+            "location": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "employment": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "authentication": {
+              "precision": 1.0,
+              "recall": 0.45,
+              "f1": 0.6206896551724138,
+              "support": 40
+            }
+          }
+        },
+        "pair_accuracy": 0.09375,
+        "ci_accuracy": [
+          0.53125,
+          0.5625390624999997
+        ],
+        "ci_f1": [
+          0.44150943396226416,
+          0.5145797598627787
+        ],
+        "fpr": 0.321875
+      },
+      "tfidf_lr_base": {
+        "binary": {
+          "accuracy": 0.4828125,
+          "precision": 0.4878048780487805,
+          "recall": 0.6875,
+          "f1": 0.5706874189364461,
+          "confusion": [
+            [
+              89,
+              231
+            ],
+            [
+              100,
+              220
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.3634232121922626,
+          "macro_f1": 0.35058052924708505,
+          "per_category_f1": {
+            "personal": 0.2918454935622318,
+            "financial": 0.4909090909090909,
+            "medical": 0.0,
+            "identity": 0.38095238095238093,
+            "location": 0.2937853107344633,
+            "employment": 0.368,
+            "authentication": 0.6285714285714286
+          }
+        },
+        "pair_accuracy": 0.146875,
+        "ci_accuracy": [
+          0.4515625,
+          0.5140625
+        ],
+        "ci_f1": [
+          0.5404647180495745,
+          0.6002587322121604
+        ],
+        "fpr": 0.721875
+      },
+      "tfidf_lr_ctx": {
+        "binary": {
+          "accuracy": 0.5609375,
+          "precision": 0.5467625899280576,
+          "recall": 0.7125,
+          "f1": 0.6187245590230664,
+          "confusion": [
+            [
+              131,
+              189
+            ],
+            [
+              92,
+              228
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.43902439024390244,
+          "macro_f1": 0.4139185944094623,
+          "per_category_f1": {
+            "personal": 0.4051724137931034,
+            "financial": 0.5121951219512195,
+            "medical": 0.0,
+            "identity": 0.5217391304347826,
+            "location": 0.4,
+            "employment": 0.4297520661157025,
+            "authentication": 0.6285714285714286
+          }
+        },
+        "pair_accuracy": 0.228125,
+        "ci_accuracy": [
+          0.5296875,
+          0.5922265624999997
+        ],
+        "ci_f1": [
+          0.5887096774193549,
+          0.6485753929436678
+        ],
+        "fpr": 0.590625
+      },
+      "distilroberta_base": {
+        "binary": {
+          "accuracy": 0.509375,
+          "precision": 0.5060728744939271,
+          "recall": 0.78125,
+          "f1": 0.6142506142506142,
+          "confusion": [
+            [
+              76,
+              244
+            ],
+            [
+              70,
+              250
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.5441354292623942,
+          "macro_f1": 0.4292062530208266,
+          "per_category_f1": {
+            "personal": 0.6504065040650406,
+            "financial": 0.4968944099378882,
+            "medical": 0.0,
+            "identity": 0.5555555555555556,
+            "location": 0.6349206349206349,
+            "employment": 0.0,
+            "authentication": 0.6666666666666666
+          }
+        },
+        "span": {
+          "precision": 0.19854014598540146,
+          "recall": 0.425,
+          "f1": 0.27064676616915423,
+          "per_category": {
+            "personal": {
+              "precision": 0.15873015873015872,
+              "recall": 0.5,
+              "f1": 0.24096385542168675,
+              "support": 80
+            },
+            "financial": {
+              "precision": 0.09036144578313253,
+              "recall": 0.375,
+              "f1": 0.14563106796116504,
+              "support": 40
+            },
+            "medical": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "identity": {
+              "precision": 0.4716981132075472,
+              "recall": 0.625,
+              "f1": 0.5376344086021505,
+              "support": 40
+            },
+            "location": {
+              "precision": 0.12030075187969924,
+              "recall": 0.4,
+              "f1": 0.18497109826589597,
+              "support": 40
+            },
+            "employment": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "authentication": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 40
+            }
+          }
+        },
+        "ms_per_sentence": 16.07980504631996,
+        "pair_accuracy": 0.03125,
+        "ci_accuracy": [
+          0.4984375,
+          0.521875
+        ],
+        "ci_f1": [
+          0.5977004059419191,
+          0.6297202375673459
+        ],
+        "fpr": 0.7625,
+        "span_gated": {
+          "precision": 0.19854014598540146,
+          "recall": 0.425,
+          "f1": 0.27064676616915423,
+          "per_category": {
+            "personal": {
+              "precision": 0.15873015873015872,
+              "recall": 0.5,
+              "f1": 0.24096385542168675,
+              "support": 80
+            },
+            "financial": {
+              "precision": 0.09036144578313253,
+              "recall": 0.375,
+              "f1": 0.14563106796116504,
+              "support": 40
+            },
+            "medical": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "identity": {
+              "precision": 0.4716981132075472,
+              "recall": 0.625,
+              "f1": 0.5376344086021505,
+              "support": 40
+            },
+            "location": {
+              "precision": 0.12030075187969924,
+              "recall": 0.4,
+              "f1": 0.18497109826589597,
+              "support": 40
+            },
+            "employment": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 40
+            },
+            "authentication": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 40
+            }
+          }
+        },
+        "span_gated_overlap": {
+          "precision": 0.45985401459854014,
+          "recall": 0.709375,
+          "f1": 0.5579898164224818
+        }
+      },
+      "distilroberta_ctx": {
+        "binary": {
+          "accuracy": 0.7890625,
+          "precision": 0.7591036414565826,
+          "recall": 0.846875,
+          "f1": 0.8005908419497785,
+          "confusion": [
+            [
+              234,
+              86
+            ],
+            [
+              49,
+              271
+            ]
+          ]
+        },
+        "category": {
+          "micro_f1": 0.7846607669616519,
+          "macro_f1": 0.749341698081203,
+          "per_category_f1": {
+            "personal": 0.898876404494382,
+            "financial": 0.8333333333333334,
+            "medical": 0.5,
+            "identity": 0.7692307692307693,
+            "location": 0.8,
+            "employment": 0.704225352112676,
+            "authentication": 0.7397260273972602
+          }
+        },
+        "span": {
+          "precision": 0.477751756440281,
+          "recall": 0.6375,
+          "f1": 0.5461847389558233,
+          "per_category": {
+            "personal": {
+              "precision": 0.3381294964028777,
+              "recall": 0.5875,
+              "f1": 0.4292237442922375,
+              "support": 80
+            },
+            "financial": {
+              "precision": 0.576271186440678,
+              "recall": 0.85,
+              "f1": 0.686868686868687,
+              "support": 40
+            },
+            "medical": {
+              "precision": 0.8333333333333334,
+              "recall": 0.375,
+              "f1": 0.5172413793103448,
+              "support": 40
+            },
+            "identity": {
+              "precision": 0.6153846153846154,
+              "recall": 1.0,
+              "f1": 0.761904761904762,
+              "support": 40
+            },
+            "location": {
+              "precision": 0.2696629213483146,
+              "recall": 0.6,
+              "f1": 0.37209302325581395,
+              "support": 40
+            },
+            "employment": {
+              "precision": 0.7916666666666666,
+              "recall": 0.475,
+              "f1": 0.5937499999999999,
+              "support": 40
+            },
+            "authentication": {
+              "precision": 0.7575757575757576,
+              "recall": 0.625,
+              "f1": 0.6849315068493151,
+              "support": 40
+            }
+          }
+        },
+        "ms_per_sentence": 9.057803824543953,
+        "pair_accuracy": 0.584375,
+        "ci_accuracy": [
+          0.7625,
+          0.815625
+        ],
+        "ci_f1": [
+          0.7753258347887287,
+          0.8253591444344157
+        ],
+        "fpr": 0.26875,
+        "span_gated": {
+          "precision": 0.4891566265060241,
+          "recall": 0.634375,
+          "f1": 0.5523809523809523,
+          "per_category": {
+            "personal": {
+              "precision": 0.35074626865671643,
+              "recall": 0.5875,
+              "f1": 0.4392523364485981,
+              "support": 80
+            },
+            "financial": {
+              "precision": 0.5964912280701754,
+              "recall": 0.85,
+              "f1": 0.7010309278350515,
+              "support": 40
+            },
+            "medical": {
+              "precision": 0.8235294117647058,
+              "recall": 0.35,
+              "f1": 0.4912280701754386,
+              "support": 40
+            },
+            "identity": {
+              "precision": 0.6153846153846154,
+              "recall": 1.0,
+              "f1": 0.761904761904762,
+              "support": 40
+            },
+            "location": {
+              "precision": 0.2823529411764706,
+              "recall": 0.6,
+              "f1": 0.384,
+              "support": 40
+            },
+            "employment": {
+              "precision": 0.7916666666666666,
+              "recall": 0.475,
+              "f1": 0.5937499999999999,
+              "support": 40
+            },
+            "authentication": {
+              "precision": 0.7575757575757576,
+              "recall": 0.625,
+              "f1": 0.6849315068493151,
+              "support": 40
+            }
+          }
+        },
+        "span_gated_overlap": {
+          "precision": 0.7566265060240964,
+          "recall": 0.815625,
+          "f1": 0.7850187983428722
+        }
+      }
+    },
+    "per_class_detection": {
+      "regex": {
+        "FIRSTNAME": [
+          0.0,
+          619
+        ],
+        "IPV6": [
+          0.9915254237288136,
+          118
+        ],
+        "JOBAREA": [
+          0.0,
+          130
+        ],
+        "JOBTITLE": [
+          0.0,
+          143
+        ],
+        "ZIPCODE": [
+          0.0,
+          119
+        ],
+        "GENDER": [
+          0.0,
+          107
+        ],
+        "PREFIX": [
+          0.0,
+          146
+        ],
+        "MIDDLENAME": [
+          0.0,
+          146
+        ],
+        "CITY": [
+          0.0,
+          141
+        ],
+        "PASSWORD": [
+          0.17886178861788618,
+          123
+        ],
+        "IPV4": [
+          1.0,
+          128
+        ],
+        "CURRENCY": [
+          0.0,
+          96
+        ],
+        "IBAN": [
+          0.9903846153846154,
+          104
+        ],
+        "AMOUNT": [
+          0.21428571428571427,
+          140
+        ],
+        "ACCOUNTNAME": [
+          0.0,
+          120
+        ],
+        "USERNAME": [
+          0.00641025641025641,
+          156
+        ],
+        "PHONENUMBER": [
+          0.8811881188118812,
+          101
+        ],
+        "EMAIL": [
+          1.0,
+          188
+        ],
+        "LASTNAME": [
+          0.0,
+          210
+        ],
+        "PHONEIMEI": [
+          0.011904761904761904,
+          84
+        ],
+        "AGE": [
+          0.0,
+          86
+        ],
+        "BITCOINADDRESS": [
+          1.0,
+          110
+        ],
+        "NEARBYGPSCOORDINATE": [
+          0.0,
+          68
+        ],
+        "JOBTYPE": [
+          0.0,
+          130
+        ],
+        "STATE": [
+          0.0,
+          124
+        ],
+        "DOB": [
+          0.0,
+          101
+        ],
+        "MAC": [
+          1.0,
+          40
+        ],
+        "SSN": [
+          0.34177215189873417,
+          79
+        ],
+        "COMPANYNAME": [
+          0.0,
+          123
+        ],
+        "SECONDARYADDRESS": [
+          0.0,
+          107
+        ],
+        "COUNTY": [
+          0.0,
+          128
+        ],
+        "ETHEREUMADDRESS": [
+          1.0,
+          72
+        ],
+        "LITECOINADDRESS": [
+          0.3953488372093023,
+          43
+        ],
+        "ACCOUNTNUMBER": [
+          0.0,
+          134
+        ],
+        "BIC": [
+          0.030303030303030304,
+          33
+        ],
+        "VEHICLEVRM": [
+          0.02857142857142857,
+          35
+        ],
+        "EYECOLOR": [
+          0.0,
+          36
+        ],
+        "CREDITCARDNUMBER": [
+          0.9915254237288136,
+          118
+        ],
+        "CREDITCARDISSUER": [
+          0.0,
+          67
+        ],
+        "MASKEDNUMBER": [
+          0.925,
+          120
+        ],
+        "CURRENCYCODE": [
+          0.0,
+          31
+        ],
+        "CURRENCYNAME": [
+          0.0,
+          31
+        ],
+        "CURRENCYSYMBOL": [
+          0.2605042016806723,
+          119
+        ],
+        "SEX": [
+          0.0,
+          114
+        ],
+        "PIN": [
+          0.08108108108108109,
+          37
+        ],
+        "CREDITCARDCVV": [
+          0.0,
+          39
+        ],
+        "VEHICLEVIN": [
+          0.9642857142857143,
+          28
+        ],
+        "HEIGHT": [
+          0.0,
+          28
+        ],
+        "BUILDINGNUMBER": [
+          0.0,
+          117
+        ],
+        "STREET": [
+          0.0,
+          130
+        ],
+        "IP": [
+          0.9886363636363636,
+          88
+        ]
+      },
+      "distilroberta_base": {
+        "FIRSTNAME": [
+          0.9967689822294022,
+          619
+        ],
+        "IPV6": [
+          1.0,
+          118
+        ],
+        "JOBAREA": [
+          0.9923076923076923,
+          130
+        ],
+        "JOBTITLE": [
+          1.0,
+          143
+        ],
+        "ZIPCODE": [
+          0.9663865546218487,
+          119
+        ],
+        "GENDER": [
+          0.9906542056074766,
+          107
+        ],
+        "PREFIX": [
+          0.952054794520548,
+          146
+        ],
+        "MIDDLENAME": [
+          0.9931506849315068,
+          146
+        ],
+        "CITY": [
+          0.9858156028368794,
+          141
+        ],
+        "PASSWORD": [
+          0.975609756097561,
+          123
+        ],
+        "IPV4": [
+          1.0,
+          128
+        ],
+        "CURRENCY": [
+          0.9791666666666666,
+          96
+        ],
+        "IBAN": [
+          1.0,
+          104
+        ],
+        "AMOUNT": [
+          1.0,
+          140
+        ],
+        "ACCOUNTNAME": [
+          1.0,
+          120
+        ],
+        "USERNAME": [
+          1.0,
+          156
+        ],
+        "PHONENUMBER": [
+          0.9702970297029703,
+          101
+        ],
+        "EMAIL": [
+          1.0,
+          188
+        ],
+        "LASTNAME": [
+          1.0,
+          210
+        ],
+        "PHONEIMEI": [
+          1.0,
+          84
+        ],
+        "AGE": [
+          0.9418604651162791,
+          86
+        ],
+        "BITCOINADDRESS": [
+          1.0,
+          110
+        ],
+        "NEARBYGPSCOORDINATE": [
+          1.0,
+          68
+        ],
+        "JOBTYPE": [
+          0.9923076923076923,
+          130
+        ],
+        "STATE": [
+          0.9919354838709677,
+          124
+        ],
+        "DOB": [
+          0.5445544554455446,
+          101
+        ],
+        "MAC": [
+          1.0,
+          40
+        ],
+        "SSN": [
+          0.9367088607594937,
+          79
+        ],
+        "COMPANYNAME": [
+          1.0,
+          123
+        ],
+        "SECONDARYADDRESS": [
+          1.0,
+          107
+        ],
+        "COUNTY": [
+          1.0,
+          128
+        ],
+        "ETHEREUMADDRESS": [
+          1.0,
+          72
+        ],
+        "LITECOINADDRESS": [
+          1.0,
+          43
+        ],
+        "ACCOUNTNUMBER": [
+          0.9776119402985075,
+          134
+        ],
+        "BIC": [
+          0.9696969696969697,
+          33
+        ],
+        "VEHICLEVRM": [
+          0.9428571428571428,
+          35
+        ],
+        "EYECOLOR": [
+          0.9722222222222222,
+          36
+        ],
+        "CREDITCARDNUMBER": [
+          0.9915254237288136,
+          118
+        ],
+        "CREDITCARDISSUER": [
+          0.9552238805970149,
+          67
+        ],
+        "MASKEDNUMBER": [
+          1.0,
+          120
+        ],
+        "CURRENCYCODE": [
+          0.967741935483871,
+          31
+        ],
+        "CURRENCYNAME": [
+          0.9032258064516129,
+          31
+        ],
+        "CURRENCYSYMBOL": [
+          0.9915966386554622,
+          119
+        ],
+        "SEX": [
+          1.0,
+          114
+        ],
+        "PIN": [
+          0.7837837837837838,
+          37
+        ],
+        "CREDITCARDCVV": [
+          0.8974358974358975,
+          39
+        ],
+        "VEHICLEVIN": [
+          1.0,
+          28
+        ],
+        "HEIGHT": [
+          1.0,
+          28
+        ],
+        "BUILDINGNUMBER": [
+          0.9829059829059829,
+          117
+        ],
+        "STREET": [
+          0.9846153846153847,
+          130
+        ],
+        "IP": [
+          0.9886363636363636,
+          88
+        ]
+      },
+      "distilroberta_ctx": {
+        "FIRSTNAME": [
+          0.9983844911147012,
+          619
+        ],
+        "IPV6": [
+          1.0,
+          118
+        ],
+        "JOBAREA": [
+          0.9769230769230769,
+          130
+        ],
+        "JOBTITLE": [
+          1.0,
+          143
+        ],
+        "ZIPCODE": [
+          0.9831932773109243,
+          119
+        ],
+        "GENDER": [
+          0.9813084112149533,
+          107
+        ],
+        "PREFIX": [
+          0.9726027397260274,
+          146
+        ],
+        "MIDDLENAME": [
+          0.9931506849315068,
+          146
+        ],
+        "CITY": [
+          0.9787234042553191,
+          141
+        ],
+        "PASSWORD": [
+          0.975609756097561,
+          123
+        ],
+        "IPV4": [
+          1.0,
+          128
+        ],
+        "CURRENCY": [
+          0.9895833333333334,
+          96
+        ],
+        "IBAN": [
+          1.0,
+          104
+        ],
+        "AMOUNT": [
+          0.9857142857142858,
+          140
+        ],
+        "ACCOUNTNAME": [
+          1.0,
+          120
+        ],
+        "USERNAME": [
+          1.0,
+          156
+        ],
+        "PHONENUMBER": [
+          0.9603960396039604,
+          101
+        ],
+        "EMAIL": [
+          1.0,
+          188
+        ],
+        "LASTNAME": [
+          1.0,
+          210
+        ],
+        "PHONEIMEI": [
+          1.0,
+          84
+        ],
+        "AGE": [
+          0.9418604651162791,
+          86
+        ],
+        "BITCOINADDRESS": [
+          1.0,
+          110
+        ],
+        "NEARBYGPSCOORDINATE": [
+          1.0,
+          68
+        ],
+        "JOBTYPE": [
+          1.0,
+          130
+        ],
+        "STATE": [
+          0.9919354838709677,
+          124
+        ],
+        "DOB": [
+          0.5247524752475248,
+          101
+        ],
+        "MAC": [
+          1.0,
+          40
+        ],
+        "SSN": [
+          0.9367088607594937,
+          79
+        ],
+        "COMPANYNAME": [
+          0.991869918699187,
+          123
+        ],
+        "SECONDARYADDRESS": [
+          1.0,
+          107
+        ],
+        "COUNTY": [
+          0.9921875,
+          128
+        ],
+        "ETHEREUMADDRESS": [
+          1.0,
+          72
+        ],
+        "LITECOINADDRESS": [
+          1.0,
+          43
+        ],
+        "ACCOUNTNUMBER": [
+          0.9776119402985075,
+          134
+        ],
+        "BIC": [
+          0.9696969696969697,
+          33
+        ],
+        "VEHICLEVRM": [
+          0.9428571428571428,
+          35
+        ],
+        "EYECOLOR": [
+          0.9444444444444444,
+          36
+        ],
+        "CREDITCARDNUMBER": [
+          0.9915254237288136,
+          118
+        ],
+        "CREDITCARDISSUER": [
+          0.9552238805970149,
+          67
+        ],
+        "MASKEDNUMBER": [
+          1.0,
+          120
+        ],
+        "CURRENCYCODE": [
+          0.967741935483871,
+          31
+        ],
+        "CURRENCYNAME": [
+          0.9032258064516129,
+          31
+        ],
+        "CURRENCYSYMBOL": [
+          0.9831932773109243,
+          119
+        ],
+        "SEX": [
+          1.0,
+          114
+        ],
+        "PIN": [
+          0.8108108108108109,
+          37
+        ],
+        "CREDITCARDCVV": [
+          0.8974358974358975,
+          39
+        ],
+        "VEHICLEVIN": [
+          1.0,
+          28
+        ],
+        "HEIGHT": [
+          1.0,
+          28
+        ],
+        "BUILDINGNUMBER": [
+          0.9829059829059829,
+          117
+        ],
+        "STREET": [
+          0.9846153846153847,
+          130
+        ],
+        "IP": [
+          1.0,
+          88
+        ]
+      }
+    },
+    "seed2_pair_accuracy": 0.64375
+  },
+  "slot_accuracy": {
+    "regex": {
+      "PHONE|pos": 1.0,
+      "NAME|neg": 1.0,
+      "PWD|pos": 0.45,
+      "PWD|neg": 1.0,
+      "ADDR|neg": 1.0,
+      "JOB|neg": 1.0,
+      "IDNUM|pos": 0.875,
+      "MED|neg": 1.0,
+      "NAME|pos": 0.0,
+      "JOB|pos": 0.0,
+      "MED|pos": 0.0,
+      "PHONE|neg": 0.0,
+      "MONEY|pos": 1.0,
+      "IDNUM|neg": 0.425,
+      "ADDR|pos": 0.0,
+      "MONEY|neg": 0.0
+    },
+    "tfidf_lr_base": {
+      "PHONE|pos": 0.85,
+      "NAME|neg": 0.3,
+      "PWD|pos": 1.0,
+      "PWD|neg": 0.0,
+      "ADDR|neg": 0.0,
+      "JOB|neg": 0.275,
+      "IDNUM|pos": 0.675,
+      "MED|neg": 0.6,
+      "NAME|pos": 0.5,
+      "JOB|pos": 0.7,
+      "MED|pos": 0.25,
+      "PHONE|neg": 0.0,
+      "MONEY|pos": 0.675,
+      "IDNUM|neg": 0.45,
+      "ADDR|pos": 0.85,
+      "MONEY|neg": 0.6
+    },
+    "tfidf_lr_ctx": {
+      "PHONE|pos": 0.95,
+      "NAME|neg": 0.525,
+      "PWD|pos": 1.0,
+      "PWD|neg": 0.2,
+      "ADDR|neg": 0.0,
+      "JOB|neg": 0.325,
+      "IDNUM|pos": 0.75,
+      "MED|neg": 0.675,
+      "NAME|pos": 0.6,
+      "JOB|pos": 0.775,
+      "MED|pos": 0.25,
+      "PHONE|neg": 0.1,
+      "MONEY|pos": 0.525,
+      "IDNUM|neg": 0.45,
+      "ADDR|pos": 0.85,
+      "MONEY|neg": 1.0
+    },
+    "distilroberta_base": {
+      "PHONE|pos": 1.0,
+      "NAME|neg": 0.0,
+      "PWD|pos": 1.0,
+      "PWD|neg": 0.0,
+      "ADDR|neg": 0.0,
+      "JOB|neg": 0.9,
+      "IDNUM|pos": 1.0,
+      "MED|neg": 1.0,
+      "NAME|pos": 1.0,
+      "JOB|pos": 0.0,
+      "MED|pos": 0.25,
+      "PHONE|neg": 0.0,
+      "MONEY|pos": 1.0,
+      "IDNUM|neg": 0.0,
+      "ADDR|pos": 1.0,
+      "MONEY|neg": 0.0
+    },
+    "distilroberta_ctx": {
+      "PHONE|pos": 1.0,
+      "NAME|neg": 1.0,
+      "PWD|pos": 0.675,
+      "PWD|neg": 0.85,
+      "ADDR|neg": 0.5,
+      "JOB|neg": 0.85,
+      "IDNUM|pos": 1.0,
+      "MED|neg": 0.95,
+      "NAME|pos": 1.0,
+      "JOB|pos": 0.625,
+      "MED|pos": 0.475,
+      "PHONE|neg": 0.675,
+      "MONEY|pos": 1.0,
+      "IDNUM|neg": 0.3,
+      "ADDR|pos": 1.0,
+      "MONEY|neg": 0.725
+    }
+  },
+  "seed2_pair_accuracy": 0.64375
+}

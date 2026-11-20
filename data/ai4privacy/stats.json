@@ -1,0 +1,47 @@
+{
+  "train": {
+    "docs": 5000,
+    "sentences": 10676,
+    "removed_overlap": 0,
+    "sensitive": 8025,
+    "spans": 14000,
+    "category_sentences": {
+      "personal": 3477,
+      "location": 1643,
+      "financial": 2098,
+      "identity": 1375,
+      "employment": 1101,
+      "authentication": 644
+    }
+  },
+  "val": {
+    "docs": 800,
+    "sentences": 1687,
+    "removed_overlap": 7,
+    "sensitive": 1295,
+    "spans": 2239,
+    "category_sentences": {
+      "financial": 326,
+      "personal": 569,
+      "identity": 217,
+      "location": 275,
+      "employment": 183,
+      "authentication": 94
+    }
+  },
+  "test": {
+    "docs": 2000,
+    "sentences": 4212,
+    "removed_overlap": 15,
+    "sensitive": 3220,
+    "spans": 5635,
+    "category_sentences": {
+      "personal": 1379,
+      "identity": 528,
+      "employment": 465,
+      "location": 645,
+      "authentication": 286,
+      "financial": 881
+    }
+  }
+}

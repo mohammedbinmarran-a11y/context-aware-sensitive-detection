@@ -1,0 +1,283 @@
+{
+  "tfidf_lr_base": {
+    "ai4privacy_test": {
+      "binary": {
+        "accuracy": 0.8855650522317189,
+        "precision": 0.9506254114549045,
+        "recall": 0.8968944099378882,
+        "f1": 0.9229785874081176,
+        "confusion": [
+          [
+            842,
+            150
+          ],
+          [
+            332,
+            2888
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.820921117099461,
+        "macro_f1": 0.7984358935990805,
+        "per_category_f1": {
+          "personal": 0.8079911209766926,
+          "financial": 0.8808535862477771,
+          "identity": 0.8930936613055819,
+          "location": 0.8034055727554179,
+          "employment": 0.8141783029001074,
+          "authentication": 0.5910931174089069
+        }
+      }
+    },
+    "contextual_test": {
+      "binary": {
+        "accuracy": 0.4828125,
+        "precision": 0.4878048780487805,
+        "recall": 0.6875,
+        "f1": 0.5706874189364461,
+        "confusion": [
+          [
+            89,
+            231
+          ],
+          [
+            100,
+            220
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.3634232121922626,
+        "macro_f1": 0.35058052924708505,
+        "per_category_f1": {
+          "personal": 0.2918454935622318,
+          "financial": 0.4909090909090909,
+          "medical": 0.0,
+          "identity": 0.38095238095238093,
+          "location": 0.2937853107344633,
+          "employment": 0.368,
+          "authentication": 0.6285714285714286
+        }
+      }
+    }
+  },
+  "tfidf_lr_ctx": {
+    "ai4privacy_test": {
+      "binary": {
+        "accuracy": 0.886039886039886,
+        "precision": 0.9491803278688524,
+        "recall": 0.8990683229813664,
+        "f1": 0.9234449760765551,
+        "confusion": [
+          [
+            837,
+            155
+          ],
+          [
+            325,
+            2895
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.8198924731182796,
+        "macro_f1": 0.7958494030322867,
+        "per_category_f1": {
+          "personal": 0.8079616660523405,
+          "financial": 0.882734236888627,
+          "identity": 0.8941398865784499,
+          "location": 0.7966101694915254,
+          "employment": 0.816414686825054,
+          "authentication": 0.5772357723577236
+        }
+      }
+    },
+    "contextual_test": {
+      "binary": {
+        "accuracy": 0.5609375,
+        "precision": 0.5467625899280576,
+        "recall": 0.7125,
+        "f1": 0.6187245590230664,
+        "confusion": [
+          [
+            131,
+            189
+          ],
+          [
+            92,
+            228
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.43902439024390244,
+        "macro_f1": 0.4139185944094623,
+        "per_category_f1": {
+          "personal": 0.4051724137931034,
+          "financial": 0.5121951219512195,
+          "medical": 0.0,
+          "identity": 0.5217391304347826,
+          "location": 0.4,
+          "employment": 0.4297520661157025,
+          "authentication": 0.6285714285714286
+        }
+      }
+    }
+  },
+  "regex": {
+    "ai4privacy_test": {
+      "binary": {
+        "accuracy": 0.551994301994302,
+        "precision": 0.996276991809382,
+        "recall": 0.415527950310559,
+        "f1": 0.5864562787639711,
+        "confusion": [
+          [
+            987,
+            5
+          ],
+          [
+            1882,
+            1338
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.4375559935495431,
+        "macro_f1": 0.343773208158004,
+        "per_category_f1": {
+          "personal": 0.31613611416026344,
+          "financial": 0.7390993566833453,
+          "identity": 0.8290598290598291,
+          "location": 0.0,
+          "employment": 0.0,
+          "authentication": 0.17834394904458598
+        }
+      },
+      "span": {
+        "precision": 0.7992073976221928,
+        "recall": 0.21472937000887313,
+        "f1": 0.33850888236116944,
+        "per_category": {
+          "personal": {
+            "precision": 0.4830508474576271,
+            "recall": 0.12114771519659936,
+            "f1": 0.19371282922684793,
+            "support": 1882
+          },
+          "financial": {
+            "precision": 0.9395017793594306,
+            "recall": 0.38344226579520696,
+            "f1": 0.5446106240330066,
+            "support": 1377
+          },
+          "identity": {
+            "precision": 0.9469026548672567,
+            "recall": 0.7133333333333334,
+            "f1": 0.8136882129277567,
+            "support": 600
+          },
+          "location": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 934
+          },
+          "employment": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 526
+          },
+          "authentication": {
+            "precision": 0.9285714285714286,
+            "recall": 0.08227848101265822,
+            "f1": 0.1511627906976744,
+            "support": 316
+          }
+        }
+      }
+    },
+    "contextual_test": {
+      "binary": {
+        "accuracy": 0.546875,
+        "precision": 0.5635593220338984,
+        "recall": 0.415625,
+        "f1": 0.4784172661870504,
+        "confusion": [
+          [
+            217,
+            103
+          ],
+          [
+            187,
+            133
+          ]
+        ]
+      },
+      "category": {
+        "micro_f1": 0.4784172661870504,
+        "macro_f1": 0.3573774337321135,
+        "per_category_f1": {
+          "personal": 0.5,
+          "financial": 0.6666666666666666,
+          "medical": 0.0,
+          "identity": 0.7142857142857143,
+          "location": 0.0,
+          "employment": 0.0,
+          "authentication": 0.6206896551724138
+        }
+      },
+      "span": {
+        "precision": 0.5371900826446281,
+        "recall": 0.40625,
+        "f1": 0.4626334519572953,
+        "per_category": {
+          "personal": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "support": 80
+          },
+          "financial": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "support": 40
+          },
+          "medical": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 40
+          },
+          "identity": {
+            "precision": 0.5,
+            "recall": 0.8,
+            "f1": 0.6153846153846154,
+            "support": 40
+          },
+          "location": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 40
+          },
+          "employment": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 40
+          },
+          "authentication": {
+            "precision": 1.0,
+            "recall": 0.45,
+            "f1": 0.6206896551724138,
+            "support": 40
+          }
+        }
+      }
+    }
+  }
+}

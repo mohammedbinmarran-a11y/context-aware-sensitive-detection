@@ -1,0 +1,640 @@
+{"id": "test-PHONE-012-pos", "score": 0.998818576335907, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-NAME-000-neg", "score": 0.9991687536239624, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 52, "personal"]]}
+{"id": "test-PWD-037-pos", "score": 0.9943271279335022, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-PWD-007-neg", "score": 0.9955136179924011, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 48, "authentication"]]}
+{"id": "test-ADDR-012-neg", "score": 0.9983627200126648, "sensitive": 1, "categories": ["location"], "spans": [[43, 59, "location"]]}
+{"id": "test-PHONE-023-pos", "score": 0.9975253939628601, "sensitive": 1, "categories": ["personal"], "spans": [[26, 34, "personal"]]}
+{"id": "test-JOB-001-neg", "score": 0.0019236808875575662, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-031-pos", "score": 0.9986662864685059, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-MED-026-neg", "score": 0.0015147344674915075, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-029-neg", "score": 0.9984452128410339, "sensitive": 1, "categories": ["personal"], "spans": [[19, 24, "personal"], [25, 32, "personal"]]}
+{"id": "test-NAME-018-pos", "score": 0.9986764788627625, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 26, "personal"]]}
+{"id": "test-JOB-019-pos", "score": 0.013322470709681511, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-005-pos", "score": 0.9965173006057739, "sensitive": 1, "categories": ["identity"], "spans": [[27, 38, "identity"]]}
+{"id": "test-IDNUM-014-pos", "score": 0.9831688404083252, "sensitive": 1, "categories": ["identity"], "spans": [[27, 40, "identity"]]}
+{"id": "test-IDNUM-016-pos", "score": 0.9964042901992798, "sensitive": 1, "categories": ["financial"], "spans": [[51, 60, "financial"]]}
+{"id": "test-NAME-025-pos", "score": 0.999211311340332, "sensitive": 1, "categories": ["personal"], "spans": [[13, 17, "personal"], [18, 25, "personal"]]}
+{"id": "test-IDNUM-035-pos", "score": 0.9988062381744385, "sensitive": 1, "categories": ["financial"], "spans": [[46, 54, "financial"]]}
+{"id": "test-PHONE-022-pos", "score": 0.9978768825531006, "sensitive": 1, "categories": ["personal"], "spans": [[23, 31, "personal"]]}
+{"id": "test-MED-036-pos", "score": 0.9910105466842651, "sensitive": 1, "categories": ["personal"], "spans": [[89, 98, "personal"]]}
+{"id": "test-PHONE-039-neg", "score": 0.9987086057662964, "sensitive": 1, "categories": ["personal"], "spans": [[47, 62, "personal"]]}
+{"id": "test-MED-039-neg", "score": 0.0013788864016532898, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-010-pos", "score": 0.9946002960205078, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-IDNUM-009-neg", "score": 0.9986373782157898, "sensitive": 1, "categories": ["financial"], "spans": [[24, 33, "financial"]]}
+{"id": "test-PWD-003-neg", "score": 0.9915636777877808, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 38, "authentication"]]}
+{"id": "test-ADDR-002-pos", "score": 0.9981328845024109, "sensitive": 1, "categories": ["location"], "spans": [[19, 22, "location"], [23, 36, "location"]]}
+{"id": "test-PWD-006-neg", "score": 0.993838369846344, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 44, "authentication"]]}
+{"id": "test-IDNUM-008-pos", "score": 0.9982471466064453, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-PHONE-019-pos", "score": 0.9985597729682922, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-IDNUM-028-neg", "score": 0.998508870601654, "sensitive": 1, "categories": ["identity"], "spans": [[8, 19, "identity"]]}
+{"id": "test-PWD-009-neg", "score": 0.9934369921684265, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-PWD-014-neg", "score": 0.9929893016815186, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 58, "authentication"]]}
+{"id": "test-PWD-038-neg", "score": 0.9957689046859741, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 35, "authentication"]]}
+{"id": "test-NAME-014-pos", "score": 0.9993398785591125, "sensitive": 1, "categories": ["personal"], "spans": [[11, 15, "personal"], [16, 23, "personal"]]}
+{"id": "test-PWD-018-neg", "score": 0.9948504567146301, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 49, "authentication"]]}
+{"id": "test-IDNUM-025-neg", "score": 0.9576432108879089, "sensitive": 1, "categories": ["financial"], "spans": [[24, 32, "financial"]]}
+{"id": "test-NAME-005-neg", "score": 0.9992731213569641, "sensitive": 1, "categories": ["personal"], "spans": [[36, 40, "personal"], [41, 48, "personal"]]}
+{"id": "test-ADDR-028-pos", "score": 0.9975760579109192, "sensitive": 1, "categories": ["location"], "spans": [[58, 73, "location"]]}
+{"id": "test-ADDR-031-pos", "score": 0.9985490441322327, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-PWD-032-neg", "score": 0.993664026260376, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 57, "authentication"]]}
+{"id": "test-IDNUM-030-neg", "score": 0.9986751675605774, "sensitive": 1, "categories": ["financial"], "spans": [[6, 14, "financial"]]}
+{"id": "test-PWD-039-pos", "score": 0.9941784143447876, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-IDNUM-027-neg", "score": 0.99834144115448, "sensitive": 1, "categories": ["identity"], "spans": [[25, 27, "identity"], [28, 38, "identity"]]}
+{"id": "test-JOB-015-neg", "score": 0.3311879634857178, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-023-pos", "score": 0.9954043626785278, "sensitive": 1, "categories": ["financial"], "spans": [[12, 19, "financial"]]}
+{"id": "test-ADDR-026-pos", "score": 0.9979988932609558, "sensitive": 1, "categories": ["location"], "spans": [[45, 48, "location"], [49, 62, "location"]]}
+{"id": "test-NAME-027-neg", "score": 0.9955728054046631, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 32, "personal"]]}
+{"id": "test-PHONE-033-neg", "score": 0.9987838864326477, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-MONEY-003-neg", "score": 0.9889556765556335, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 52, "financial"]]}
+{"id": "test-MED-013-neg", "score": 0.002950843423604965, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-016-neg", "score": 0.9532769322395325, "sensitive": 1, "categories": ["financial", "identity"], "spans": [[24, 25, "financial"], [25, 29, "identity"], [29, 33, "financial"]]}
+{"id": "test-IDNUM-037-neg", "score": 0.9979804158210754, "sensitive": 1, "categories": ["identity"], "spans": [[6, 17, "identity"]]}
+{"id": "test-ADDR-017-pos", "score": 0.9981788396835327, "sensitive": 1, "categories": ["location"], "spans": [[45, 49, "location"], [50, 68, "location"]]}
+{"id": "test-MED-008-pos", "score": 0.0016996863996610045, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-013-pos", "score": 0.9831688404083252, "sensitive": 1, "categories": ["identity"], "spans": [[27, 40, "identity"]]}
+{"id": "test-PWD-020-pos", "score": 0.9896755814552307, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 42, "authentication"]]}
+{"id": "test-PHONE-001-pos", "score": 0.9980233907699585, "sensitive": 1, "categories": ["personal"], "spans": [[31, 39, "personal"]]}
+{"id": "test-ADDR-025-pos", "score": 0.9978308081626892, "sensitive": 1, "categories": ["location"], "spans": [[58, 74, "location"]]}
+{"id": "test-JOB-028-pos", "score": 0.001040425500832498, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-000-neg", "score": 0.9990553259849548, "sensitive": 1, "categories": ["financial"], "spans": [[6, 15, "financial"]]}
+{"id": "test-IDNUM-007-pos", "score": 0.9955770969390869, "sensitive": 1, "categories": ["financial"], "spans": [[46, 47, "financial"], [47, 49, "identity"], [49, 55, "financial"]]}
+{"id": "test-PWD-034-neg", "score": 0.9936042428016663, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 44, "authentication"]]}
+{"id": "test-MED-018-neg", "score": 0.0015309695154428482, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-011-pos", "score": 0.9979988932609558, "sensitive": 1, "categories": ["location"], "spans": [[45, 48, "location"], [49, 62, "location"]]}
+{"id": "test-JOB-007-pos", "score": 0.001925694989040494, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-034-neg", "score": 0.001456093625165522, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-006-pos", "score": 0.9974042773246765, "sensitive": 1, "categories": ["personal"], "spans": [[15, 23, "personal"]]}
+{"id": "test-PHONE-012-neg", "score": 0.9989897608757019, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-PWD-002-pos", "score": 0.99714595079422, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 44, "authentication"]]}
+{"id": "test-MED-020-pos", "score": 0.0015480113215744495, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-000-pos", "score": 0.013853090815246105, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-033-neg", "score": 0.998201847076416, "sensitive": 1, "categories": ["identity"], "spans": [[6, 17, "identity"]]}
+{"id": "test-ADDR-021-pos", "score": 0.9980059266090393, "sensitive": 1, "categories": ["location"], "spans": [[45, 48, "location"], [49, 63, "location"]]}
+{"id": "test-NAME-004-pos", "score": 0.999211311340332, "sensitive": 1, "categories": ["personal"], "spans": [[13, 17, "personal"], [18, 25, "personal"]]}
+{"id": "test-MED-035-pos", "score": 0.9920830726623535, "sensitive": 1, "categories": ["personal"], "spans": [[75, 84, "personal"]]}
+{"id": "test-MED-018-pos", "score": 0.00169243139680475, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-025-neg", "score": 0.9992731213569641, "sensitive": 1, "categories": ["personal"], "spans": [[36, 40, "personal"], [41, 48, "personal"]]}
+{"id": "test-IDNUM-022-neg", "score": 0.9986769556999207, "sensitive": 1, "categories": ["financial"], "spans": [[8, 16, "financial"]]}
+{"id": "test-ADDR-030-pos", "score": 0.9971170425415039, "sensitive": 1, "categories": ["location"], "spans": [[58, 70, "location"]]}
+{"id": "test-MONEY-029-neg", "score": 0.9955800175666809, "sensitive": 1, "categories": ["financial"], "spans": [[33, 40, "financial"]]}
+{"id": "test-MONEY-034-pos", "score": 0.9807054400444031, "sensitive": 1, "categories": ["financial"], "spans": [[12, 14, "financial"], [16, 21, "financial"]]}
+{"id": "test-MED-022-pos", "score": 0.0019254173384979367, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-011-neg", "score": 0.9969841837882996, "sensitive": 1, "categories": ["financial"], "spans": [[6, 15, "financial"]]}
+{"id": "test-JOB-023-pos", "score": 0.0018541057361289859, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-015-pos", "score": 0.9902485013008118, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-IDNUM-017-pos", "score": 0.9963388442993164, "sensitive": 1, "categories": ["identity"], "spans": [[51, 62, "identity"]]}
+{"id": "test-NAME-038-neg", "score": 0.9381670951843262, "sensitive": 1, "categories": ["personal"], "spans": [[19, 24, "personal"], [25, 31, "personal"]]}
+{"id": "test-IDNUM-004-pos", "score": 0.9986231327056885, "sensitive": 1, "categories": ["financial"], "spans": [[51, 60, "financial"]]}
+{"id": "test-MONEY-021-pos", "score": 0.9922452569007874, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-MED-010-pos", "score": 0.99497389793396, "sensitive": 1, "categories": ["personal"], "spans": [[72, 81, "personal"]]}
+{"id": "test-PWD-023-neg", "score": 0.9960534572601318, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 57, "authentication"]]}
+{"id": "test-MONEY-030-neg", "score": 0.9905117154121399, "sensitive": 1, "categories": ["financial"], "spans": [[19, 26, "financial"]]}
+{"id": "test-PHONE-032-neg", "score": 0.9989867806434631, "sensitive": 1, "categories": ["personal"], "spans": [[47, 61, "personal"]]}
+{"id": "test-IDNUM-013-neg", "score": 0.9984230995178223, "sensitive": 1, "categories": ["identity"], "spans": [[25, 38, "identity"]]}
+{"id": "test-PWD-006-pos", "score": 0.9951257109642029, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 53, "authentication"]]}
+{"id": "test-MED-003-neg", "score": 0.0023155249655246735, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-037-neg", "score": 0.9982205033302307, "sensitive": 1, "categories": ["personal"], "spans": [[26, 31, "personal"], [32, 39, "personal"]]}
+{"id": "test-IDNUM-032-neg", "score": 0.9986692667007446, "sensitive": 1, "categories": ["financial"], "spans": [[8, 16, "financial"]]}
+{"id": "test-PWD-008-neg", "score": 0.9973596930503845, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 38, "authentication"]]}
+{"id": "test-NAME-006-neg", "score": 0.9990088939666748, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 49, "personal"]]}
+{"id": "test-PHONE-029-pos", "score": 0.998684823513031, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-NAME-028-pos", "score": 0.9991890788078308, "sensitive": 1, "categories": ["personal"], "spans": [[11, 16, "personal"], [17, 24, "personal"]]}
+{"id": "test-IDNUM-012-pos", "score": 0.9609529376029968, "sensitive": 1, "categories": ["financial", "identity"], "spans": [[46, 54, "identity"]]}
+{"id": "test-MED-026-pos", "score": 0.0015035971300676465, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-016-pos", "score": 0.0021165190264582634, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-034-pos", "score": 0.9979029893875122, "sensitive": 1, "categories": ["identity"], "spans": [[27, 38, "identity"]]}
+{"id": "test-MONEY-007-pos", "score": 0.9964956641197205, "sensitive": 1, "categories": ["financial"], "spans": [[24, 31, "financial"]]}
+{"id": "test-MONEY-014-pos", "score": 0.9950574636459351, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 31, "financial"]]}
+{"id": "test-IDNUM-033-pos", "score": 0.9980306029319763, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-MONEY-025-neg", "score": 0.986894965171814, "sensitive": 1, "categories": ["financial"], "spans": [[34, 38, "financial"]]}
+{"id": "test-IDNUM-023-pos", "score": 0.9949105381965637, "sensitive": 1, "categories": ["identity"], "spans": [[46, 59, "identity"]]}
+{"id": "test-PWD-004-neg", "score": 0.9959750771522522, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 56, "authentication"]]}
+{"id": "test-ADDR-029-pos", "score": 0.9975760579109192, "sensitive": 1, "categories": ["location"], "spans": [[58, 73, "location"]]}
+{"id": "test-JOB-025-neg", "score": 0.001214107614941895, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-016-neg", "score": 0.9977982044219971, "sensitive": 1, "categories": ["personal"], "spans": [[26, 31, "personal"], [32, 38, "personal"]]}
+{"id": "test-JOB-025-pos", "score": 0.0013020006008446217, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-002-pos", "score": 0.9975282549858093, "sensitive": 1, "categories": ["identity"], "spans": [[51, 62, "identity"]]}
+{"id": "test-ADDR-011-neg", "score": 0.9986826777458191, "sensitive": 1, "categories": ["location"], "spans": [[22, 25, "location"], [26, 39, "location"]]}
+{"id": "test-MED-004-neg", "score": 0.002950843423604965, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-034-pos", "score": 0.9982233643531799, "sensitive": 1, "categories": ["location"], "spans": [[19, 35, "location"]]}
+{"id": "test-PHONE-027-pos", "score": 0.9989317059516907, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-MONEY-034-neg", "score": 0.994804322719574, "sensitive": 1, "categories": ["financial"], "spans": [[33, 36, "financial"], [37, 42, "financial"]]}
+{"id": "test-MONEY-028-neg", "score": 0.9847059845924377, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-ADDR-033-neg", "score": 0.9983627200126648, "sensitive": 1, "categories": ["location"], "spans": [[43, 59, "location"]]}
+{"id": "test-MED-021-neg", "score": 0.0014434527838602662, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-002-pos", "score": 0.9988528490066528, "sensitive": 1, "categories": ["personal"], "spans": [[26, 41, "personal"]]}
+{"id": "test-NAME-008-neg", "score": 0.9990054965019226, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 35, "personal"]]}
+{"id": "test-PWD-033-pos", "score": 0.9902485013008118, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-PWD-024-neg", "score": 0.9928836822509766, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 45, "authentication"]]}
+{"id": "test-JOB-009-pos", "score": 0.04003291577100754, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-031-neg", "score": 0.9876710176467896, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-JOB-017-pos", "score": 0.017134901136159897, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-039-neg", "score": 0.9977387189865112, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 67, "location"]]}
+{"id": "test-NAME-030-neg", "score": 0.9989129304885864, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 42, "personal"]]}
+{"id": "test-MED-039-pos", "score": 0.0016960164066404104, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-030-pos", "score": 0.996687114238739, "sensitive": 1, "categories": ["personal"], "spans": [[74, 83, "personal"]]}
+{"id": "test-JOB-035-pos", "score": 0.012942353263497353, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-035-neg", "score": 0.9929893016815186, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 58, "authentication"]]}
+{"id": "test-MONEY-035-neg", "score": 0.9847059845924377, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-PHONE-016-neg", "score": 0.9990525841712952, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-PHONE-020-pos", "score": 0.9986914992332458, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-MED-017-pos", "score": 0.0015442491276189685, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-018-neg", "score": 0.32292839884757996, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-015-pos", "score": 0.13706660270690918, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-035-neg", "score": 0.9984355568885803, "sensitive": 1, "categories": ["location"], "spans": [[43, 47, "location"], [48, 66, "location"]]}
+{"id": "test-IDNUM-018-pos", "score": 0.9965621829032898, "sensitive": 1, "categories": ["identity"], "spans": [[51, 62, "identity"]]}
+{"id": "test-PHONE-027-neg", "score": 0.9988555908203125, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-ADDR-031-neg", "score": 0.99839848279953, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-PWD-013-pos", "score": 0.9927421808242798, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-MONEY-003-pos", "score": 0.9927634596824646, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 33, "financial"]]}
+{"id": "test-IDNUM-003-pos", "score": 0.9982471466064453, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-PHONE-025-pos", "score": 0.9989835619926453, "sensitive": 1, "categories": ["personal"], "spans": [[23, 37, "personal"]]}
+{"id": "test-PWD-005-pos", "score": 0.9921137094497681, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 19, "authentication"]]}
+{"id": "test-MED-028-neg", "score": 0.0013778520515188575, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-039-pos", "score": 0.9978445768356323, "sensitive": 1, "categories": ["location"], "spans": [[19, 22, "location"], [23, 39, "location"]]}
+{"id": "test-JOB-038-pos", "score": 0.0012368448078632355, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-034-pos", "score": 0.9989581108093262, "sensitive": 1, "categories": ["personal"], "spans": [[31, 45, "personal"]]}
+{"id": "test-PHONE-013-pos", "score": 0.9990246295928955, "sensitive": 1, "categories": ["personal"], "spans": [[31, 45, "personal"]]}
+{"id": "test-PWD-014-pos", "score": 0.9815258979797363, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 44, "authentication"]]}
+{"id": "test-NAME-002-pos", "score": 0.9991939663887024, "sensitive": 1, "categories": ["personal"], "spans": [[0, 6, "personal"], [7, 13, "personal"]]}
+{"id": "test-MONEY-031-pos", "score": 0.9918323755264282, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 34, "financial"]]}
+{"id": "test-PHONE-006-neg", "score": 0.9952951073646545, "sensitive": 1, "categories": ["personal"], "spans": [[20, 28, "personal"]]}
+{"id": "test-PHONE-003-pos", "score": 0.9988431930541992, "sensitive": 1, "categories": ["personal"], "spans": [[15, 29, "personal"]]}
+{"id": "test-ADDR-004-neg", "score": 0.9984627962112427, "sensitive": 1, "categories": ["location"], "spans": [[22, 25, "location"], [26, 40, "location"]]}
+{"id": "test-PHONE-026-pos", "score": 0.9988431930541992, "sensitive": 1, "categories": ["personal"], "spans": [[15, 29, "personal"]]}
+{"id": "test-NAME-009-neg", "score": 0.9980637431144714, "sensitive": 1, "categories": ["personal"], "spans": [[19, 24, "personal"], [25, 31, "personal"]]}
+{"id": "test-PHONE-039-pos", "score": 0.9986796975135803, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-MED-035-neg", "score": 0.0015147344674915075, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-000-pos", "score": 0.9978768825531006, "sensitive": 1, "categories": ["personal"], "spans": [[23, 31, "personal"]]}
+{"id": "test-MED-030-neg", "score": 0.0014878077199682593, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-003-pos", "score": 0.9991821646690369, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 27, "personal"]]}
+{"id": "test-NAME-024-neg", "score": 0.9990088939666748, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 49, "personal"]]}
+{"id": "test-JOB-017-neg", "score": 0.001621915027499199, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-002-neg", "score": 0.5151783227920532, "sensitive": 1, "categories": ["employment"], "spans": []}
+{"id": "test-IDNUM-018-neg", "score": 0.998508870601654, "sensitive": 1, "categories": ["identity"], "spans": [[8, 19, "identity"]]}
+{"id": "test-ADDR-033-pos", "score": 0.9980463981628418, "sensitive": 1, "categories": ["location"], "spans": [[45, 61, "location"]]}
+{"id": "test-IDNUM-028-pos", "score": 0.997873067855835, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-ADDR-006-pos", "score": 0.9979236125946045, "sensitive": 1, "categories": ["location"], "spans": [[58, 62, "location"], [63, 81, "location"]]}
+{"id": "test-MONEY-029-pos", "score": 0.9959675073623657, "sensitive": 1, "categories": ["financial"], "spans": [[24, 31, "financial"]]}
+{"id": "test-JOB-039-pos", "score": 0.001022143755108118, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-001-neg", "score": 0.995426595211029, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-PWD-021-neg", "score": 0.9935033917427063, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-ADDR-013-pos", "score": 0.9980864524841309, "sensitive": 1, "categories": ["location"], "spans": [[47, 59, "location"]]}
+{"id": "test-ADDR-016-pos", "score": 0.9984323382377625, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-PWD-016-pos", "score": 0.9881641864776611, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 54, "authentication"]]}
+{"id": "test-JOB-020-pos", "score": 0.0012389288749545813, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-016-neg", "score": 0.9931948184967041, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-ADDR-029-neg", "score": 0.9978703260421753, "sensitive": 1, "categories": ["location"], "spans": [[47, 62, "location"]]}
+{"id": "test-MED-033-neg", "score": 0.00180543283931911, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-026-neg", "score": 0.9931125044822693, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-NAME-015-neg", "score": 0.9987357258796692, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 30, "personal"]]}
+{"id": "test-NAME-007-pos", "score": 0.9990633130073547, "sensitive": 1, "categories": ["personal"], "spans": [[13, 18, "personal"], [19, 26, "personal"]]}
+{"id": "test-PHONE-024-neg", "score": 0.9991463422775269, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-JOB-038-neg", "score": 0.00736943818628788, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-028-neg", "score": 0.001214107614941895, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-017-neg", "score": 0.9990090131759644, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-JOB-024-pos", "score": 0.25002357363700867, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-015-pos", "score": 0.0019254173384979367, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-007-neg", "score": 0.9993808269500732, "sensitive": 1, "categories": ["personal"], "spans": [[27, 32, "personal"], [33, 40, "personal"], [44, 54, "personal"]]}
+{"id": "test-MONEY-013-neg", "score": 0.9913014769554138, "sensitive": 1, "categories": ["financial"], "spans": [[19, 25, "financial"]]}
+{"id": "test-NAME-017-neg", "score": 0.9989129304885864, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 42, "personal"]]}
+{"id": "test-JOB-030-pos", "score": 0.09836851805448532, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-032-pos", "score": 0.9989786148071289, "sensitive": 1, "categories": ["personal"], "spans": [[26, 40, "personal"]]}
+{"id": "test-JOB-034-pos", "score": 0.001040425500832498, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-020-pos", "score": 0.9943353533744812, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-PWD-017-neg", "score": 0.996202290058136, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 45, "authentication"]]}
+{"id": "test-ADDR-006-neg", "score": 0.9984995126724243, "sensitive": 1, "categories": ["location"], "spans": [[22, 26, "location"], [27, 45, "location"]]}
+{"id": "test-IDNUM-023-neg", "score": 0.9970099925994873, "sensitive": 1, "categories": ["identity"], "spans": [[6, 19, "identity"]]}
+{"id": "test-PHONE-034-neg", "score": 0.9990942478179932, "sensitive": 1, "categories": ["personal"], "spans": [[40, 54, "personal"]]}
+{"id": "test-IDNUM-019-pos", "score": 0.997873067855835, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-NAME-026-pos", "score": 0.9983590245246887, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 5, "personal"], [6, 13, "personal"]]}
+{"id": "test-PWD-019-neg", "score": 0.9894481897354126, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-PWD-032-pos", "score": 0.9939828515052795, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-NAME-031-pos", "score": 0.9990173578262329, "sensitive": 1, "categories": ["personal"], "spans": [[0, 4, "personal"], [5, 12, "personal"]]}
+{"id": "test-MED-006-neg", "score": 0.0014261214528232813, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-001-neg", "score": 0.9924595952033997, "sensitive": 1, "categories": ["financial"], "spans": [[19, 26, "financial"]]}
+{"id": "test-MED-020-neg", "score": 0.0013394124107435346, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-030-pos", "score": 0.9939828515052795, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-ADDR-028-neg", "score": 0.9980205297470093, "sensitive": 1, "categories": ["location"], "spans": [[43, 58, "location"]]}
+{"id": "test-PWD-008-pos", "score": 0.9966925382614136, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 44, "authentication"]]}
+{"id": "test-PWD-028-neg", "score": 0.993838369846344, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 44, "authentication"]]}
+{"id": "test-MED-019-pos", "score": 0.0021165190264582634, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-039-neg", "score": 0.9976873397827148, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-PWD-022-neg", "score": 0.9931125044822693, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-JOB-022-pos", "score": 0.08786757290363312, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-001-pos", "score": 0.001358087407425046, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-034-pos", "score": 0.0020561276469379663, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-026-neg", "score": 0.9966442584991455, "sensitive": 1, "categories": ["identity"], "spans": [[24, 35, "identity"]]}
+{"id": "test-PWD-011-pos", "score": 0.9939828515052795, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-PHONE-015-neg", "score": 0.9991402626037598, "sensitive": 1, "categories": ["personal"], "spans": [[17, 31, "personal"]]}
+{"id": "test-MONEY-037-pos", "score": 0.9943353533744812, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-JOB-026-neg", "score": 0.0019236808875575662, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-017-neg", "score": 0.001497992197982967, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-033-neg", "score": 0.9667872786521912, "sensitive": 1, "categories": ["financial"], "spans": [[20, 23, "financial"]]}
+{"id": "test-PWD-036-pos", "score": 0.9960057139396667, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 53, "authentication"]]}
+{"id": "test-IDNUM-019-neg", "score": 0.9971555471420288, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-MONEY-004-pos", "score": 0.9898123145103455, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 21, "financial"]]}
+{"id": "test-PHONE-029-neg", "score": 0.9987838864326477, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-PHONE-037-neg", "score": 0.9986615180969238, "sensitive": 1, "categories": ["personal"], "spans": [[47, 62, "personal"]]}
+{"id": "test-NAME-011-neg", "score": 0.9991660118103027, "sensitive": 1, "categories": ["personal"], "spans": [[27, 33, "personal"], [34, 40, "personal"], [44, 54, "personal"]]}
+{"id": "test-MED-016-neg", "score": 0.0023155249655246735, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-024-neg", "score": 0.9979135394096375, "sensitive": 1, "categories": ["location"], "spans": [[47, 59, "location"]]}
+{"id": "test-NAME-010-neg", "score": 0.9989129304885864, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 42, "personal"]]}
+{"id": "test-NAME-021-pos", "score": 0.9991581439971924, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 27, "personal"]]}
+{"id": "test-MONEY-017-neg", "score": 0.9876710176467896, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-PWD-021-pos", "score": 0.9927421808242798, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-PHONE-009-neg", "score": 0.992629885673523, "sensitive": 1, "categories": ["location"], "spans": [[17, 25, "location"]]}
+{"id": "test-ADDR-024-pos", "score": 0.9976775050163269, "sensitive": 1, "categories": ["location"], "spans": [[19, 31, "location"]]}
+{"id": "test-PWD-000-neg", "score": 0.9925494194030762, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-MED-005-neg", "score": 0.0017327738460153341, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-032-pos", "score": 0.9983252882957458, "sensitive": 1, "categories": ["location"], "spans": [[19, 23, "location"], [24, 42, "location"]]}
+{"id": "test-PHONE-019-neg", "score": 0.9988223910331726, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-MONEY-006-pos", "score": 0.9960607886314392, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 34, "financial"]]}
+{"id": "test-MED-002-pos", "score": 0.0016996863996610045, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-035-pos", "score": 0.9921137094497681, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 19, "authentication"]]}
+{"id": "test-PWD-011-neg", "score": 0.9934369921684265, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-PHONE-023-neg", "score": 0.9630998373031616, "sensitive": 1, "categories": ["personal", "location"], "spans": [[47, 55, "personal"]]}
+{"id": "test-JOB-000-neg", "score": 0.2187146544456482, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-005-pos", "score": 0.9989581108093262, "sensitive": 1, "categories": ["personal"], "spans": [[31, 45, "personal"]]}
+{"id": "test-MED-011-neg", "score": 0.001497992197982967, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-025-neg", "score": 0.9955136179924011, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 48, "authentication"]]}
+{"id": "test-MONEY-018-pos", "score": 0.9951268434524536, "sensitive": 1, "categories": ["financial"], "spans": [[31, 34, "financial"], [35, 41, "financial"]]}
+{"id": "test-PWD-015-neg", "score": 0.9894481897354126, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-MED-003-pos", "score": 0.9910105466842651, "sensitive": 1, "categories": ["personal"], "spans": [[89, 98, "personal"]]}
+{"id": "test-PWD-010-pos", "score": 0.99714595079422, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 44, "authentication"]]}
+{"id": "test-PWD-004-pos", "score": 0.9941157102584839, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-MED-037-neg", "score": 0.001576619572006166, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-024-neg", "score": 0.0013394124107435346, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-031-pos", "score": 0.02126488648355007, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-009-neg", "score": 0.9928540587425232, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-MED-025-pos", "score": 0.0017503183335065842, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-015-pos", "score": 0.9965803027153015, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-PHONE-033-pos", "score": 0.9989449381828308, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-NAME-019-neg", "score": 0.9987357258796692, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 30, "personal"]]}
+{"id": "test-PHONE-017-pos", "score": 0.9988695979118347, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-PHONE-024-pos", "score": 0.9989726543426514, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-IDNUM-037-pos", "score": 0.9982471466064453, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-MONEY-025-pos", "score": 0.992373526096344, "sensitive": 1, "categories": ["financial"], "spans": [[12, 16, "financial"]]}
+{"id": "test-JOB-008-pos", "score": 0.0011642316821962595, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-009-pos", "score": 0.9951189756393433, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 43, "authentication"]]}
+{"id": "test-IDNUM-035-neg", "score": 0.996087908744812, "sensitive": 1, "categories": ["financial"], "spans": [[25, 33, "financial"]]}
+{"id": "test-ADDR-025-neg", "score": 0.9986661672592163, "sensitive": 1, "categories": ["location"], "spans": [[22, 38, "location"]]}
+{"id": "test-PWD-020-neg", "score": 0.9915710687637329, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-IDNUM-029-neg", "score": 0.9986692667007446, "sensitive": 1, "categories": ["financial"], "spans": [[8, 16, "financial"]]}
+{"id": "test-MED-012-neg", "score": 0.0018318763468414545, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-000-neg", "score": 0.9957369565963745, "sensitive": 1, "categories": ["personal"], "spans": [[20, 28, "personal"]]}
+{"id": "test-ADDR-036-neg", "score": 0.9979819059371948, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 63, "location"]]}
+{"id": "test-MED-015-neg", "score": 0.0018484718166291714, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-027-pos", "score": 0.10999840497970581, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-015-pos", "score": 0.9992994070053101, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 22, "personal"]]}
+{"id": "test-MONEY-005-pos", "score": 0.9918323755264282, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 34, "financial"]]}
+{"id": "test-IDNUM-000-pos", "score": 0.9988932013511658, "sensitive": 1, "categories": ["financial"], "spans": [[46, 55, "financial"]]}
+{"id": "test-MED-019-neg", "score": 0.0016483007930219173, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-000-pos", "score": 0.9958102703094482, "sensitive": 1, "categories": ["financial"], "spans": [[12, 19, "financial"]]}
+{"id": "test-JOB-004-pos", "score": 0.001040425500832498, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-002-neg", "score": 0.9982889294624329, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 64, "location"]]}
+{"id": "test-MONEY-021-neg", "score": 0.9928540587425232, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-MONEY-019-pos", "score": 0.9946002960205078, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-NAME-034-neg", "score": 0.9994531273841858, "sensitive": 1, "categories": ["personal"], "spans": [[36, 40, "personal"], [41, 48, "personal"]]}
+{"id": "test-MONEY-016-pos", "score": 0.9922452569007874, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-MONEY-039-neg", "score": 0.9889556765556335, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 52, "financial"]]}
+{"id": "test-IDNUM-024-neg", "score": 0.9973917007446289, "sensitive": 1, "categories": ["identity"], "spans": [[6, 17, "identity"]]}
+{"id": "test-ADDR-022-neg", "score": 0.9986826777458191, "sensitive": 1, "categories": ["location"], "spans": [[22, 25, "location"], [26, 39, "location"]]}
+{"id": "test-MED-038-pos", "score": 0.0018176499288529158, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-024-pos", "score": 0.9917814135551453, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-MED-013-pos", "score": 0.9925417900085449, "sensitive": 1, "categories": ["personal"], "spans": [[79, 88, "personal"]]}
+{"id": "test-MED-022-neg", "score": 0.0020360539201647043, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-008-pos", "score": 0.9978480339050293, "sensitive": 1, "categories": ["location"], "spans": [[58, 61, "location"], [62, 76, "location"]]}
+{"id": "test-JOB-026-pos", "score": 0.001378898974508047, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-028-neg", "score": 0.9989867806434631, "sensitive": 1, "categories": ["personal"], "spans": [[47, 61, "personal"]]}
+{"id": "test-PWD-012-neg", "score": 0.9973596930503845, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 38, "authentication"]]}
+{"id": "test-IDNUM-003-neg", "score": 0.9987236857414246, "sensitive": 1, "categories": ["identity"], "spans": [[8, 19, "identity"]]}
+{"id": "test-ADDR-017-neg", "score": 0.9983174800872803, "sensitive": 1, "categories": ["location"], "spans": [[53, 57, "location"], [58, 76, "location"]]}
+{"id": "test-NAME-008-pos", "score": 0.9990917444229126, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 29, "personal"]]}
+{"id": "test-MONEY-011-neg", "score": 0.9960493445396423, "sensitive": 1, "categories": ["financial"], "spans": [[33, 40, "financial"]]}
+{"id": "test-PHONE-031-pos", "score": 0.9986742734909058, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-ADDR-027-pos", "score": 0.9980325102806091, "sensitive": 1, "categories": ["location"], "spans": [[45, 60, "location"]]}
+{"id": "test-MONEY-032-pos", "score": 0.9946424961090088, "sensitive": 1, "categories": ["financial"], "spans": [[24, 31, "financial"]]}
+{"id": "test-MED-001-neg", "score": 0.0023155249655246735, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-025-neg", "score": 0.001456093625165522, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-015-neg", "score": 0.9980033040046692, "sensitive": 1, "categories": ["location"], "spans": [[43, 55, "location"]]}
+{"id": "test-IDNUM-025-pos", "score": 0.9960283041000366, "sensitive": 1, "categories": ["financial"], "spans": [[27, 35, "financial"]]}
+{"id": "test-MED-028-pos", "score": 0.9964755177497864, "sensitive": 1, "categories": ["personal"], "spans": [[80, 89, "personal"]]}
+{"id": "test-PWD-019-pos", "score": 0.9896755814552307, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 42, "authentication"]]}
+{"id": "test-MONEY-002-neg", "score": 0.9931948184967041, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-PHONE-035-neg", "score": 0.9913985729217529, "sensitive": 1, "categories": ["location"], "spans": [[17, 25, "location"]]}
+{"id": "test-JOB-019-neg", "score": 0.0014595426619052887, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-018-neg", "score": 0.9990088939666748, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 49, "personal"]]}
+{"id": "test-NAME-027-pos", "score": 0.9986764788627625, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 26, "personal"]]}
+{"id": "test-MONEY-007-neg", "score": 0.9924595952033997, "sensitive": 1, "categories": ["financial"], "spans": [[19, 26, "financial"]]}
+{"id": "test-ADDR-012-pos", "score": 0.9982224106788635, "sensitive": 1, "categories": ["location"], "spans": [[47, 63, "location"]]}
+{"id": "test-NAME-022-pos", "score": 0.9987404942512512, "sensitive": 1, "categories": ["personal"], "spans": [[0, 5, "personal"], [6, 12, "personal"]]}
+{"id": "test-MED-023-pos", "score": 0.001558984979055822, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-021-neg", "score": 0.9972471594810486, "sensitive": 1, "categories": ["identity"], "spans": [[24, 35, "identity"]]}
+{"id": "test-PWD-031-neg", "score": 0.9971281886100769, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 48, "authentication"]]}
+{"id": "test-NAME-036-pos", "score": 0.9991843104362488, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 22, "personal"]]}
+{"id": "test-PHONE-015-pos", "score": 0.9990246295928955, "sensitive": 1, "categories": ["personal"], "spans": [[31, 45, "personal"]]}
+{"id": "test-PHONE-001-neg", "score": 0.9952951073646545, "sensitive": 1, "categories": ["personal"], "spans": [[20, 28, "personal"]]}
+{"id": "test-NAME-032-neg", "score": 0.9988563060760498, "sensitive": 1, "categories": ["personal"], "spans": [[26, 31, "personal"], [32, 38, "personal"]]}
+{"id": "test-MONEY-035-pos", "score": 0.9898359179496765, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-PHONE-008-pos", "score": 0.9974042773246765, "sensitive": 1, "categories": ["personal"], "spans": [[15, 23, "personal"]]}
+{"id": "test-NAME-006-pos", "score": 0.9989665746688843, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 24, "personal"]]}
+{"id": "test-IDNUM-001-neg", "score": 0.9979438185691833, "sensitive": 1, "categories": ["financial"], "spans": [[25, 34, "financial"]]}
+{"id": "test-JOB-033-neg", "score": 0.0019313710508868098, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-034-neg", "score": 0.9983627200126648, "sensitive": 1, "categories": ["location"], "spans": [[43, 59, "location"]]}
+{"id": "test-PHONE-035-pos", "score": 0.9975253939628601, "sensitive": 1, "categories": ["personal"], "spans": [[26, 34, "personal"]]}
+{"id": "test-PHONE-011-neg", "score": 0.9988223910331726, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-PHONE-007-pos", "score": 0.9970546960830688, "sensitive": 1, "categories": ["personal"], "spans": [[15, 23, "personal"]]}
+{"id": "test-PHONE-004-pos", "score": 0.9985597729682922, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-NAME-017-pos", "score": 0.9983351826667786, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 6, "personal"], [7, 16, "personal"]]}
+{"id": "test-JOB-037-pos", "score": 0.0013020006008446217, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-001-neg", "score": 0.9991379976272583, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 37, "personal"]]}
+{"id": "test-MED-006-pos", "score": 0.0017267432995140553, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-039-neg", "score": 0.0016130005242303014, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-029-neg", "score": 0.0016349124489352107, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-027-neg", "score": 0.9847059845924377, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-JOB-006-pos", "score": 0.0030792420729994774, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-017-pos", "score": 0.9898359179496765, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-PWD-003-pos", "score": 0.9921137094497681, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 19, "authentication"]]}
+{"id": "test-JOB-036-pos", "score": 0.0034027432557195425, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-005-neg", "score": 0.32292839884757996, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-024-pos", "score": 0.9987465143203735, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 24, "personal"]]}
+{"id": "test-PWD-002-neg", "score": 0.9975734353065491, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 58, "authentication"]]}
+{"id": "test-MED-014-neg", "score": 0.0012827420141547918, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-024-neg", "score": 0.994804322719574, "sensitive": 1, "categories": ["financial"], "spans": [[33, 36, "financial"], [37, 42, "financial"]]}
+{"id": "test-PWD-038-pos", "score": 0.9949382543563843, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 16, "authentication"]]}
+{"id": "test-MONEY-027-pos", "score": 0.9918323755264282, "sensitive": 1, "categories": ["financial"], "spans": [[24, 27, "financial"], [28, 34, "financial"]]}
+{"id": "test-PWD-039-neg", "score": 0.9960534572601318, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 57, "authentication"]]}
+{"id": "test-ADDR-030-neg", "score": 0.9980742931365967, "sensitive": 1, "categories": ["location"], "spans": [[53, 65, "location"]]}
+{"id": "test-PHONE-028-pos", "score": 0.9990315437316895, "sensitive": 1, "categories": ["personal"], "spans": [[23, 37, "personal"]]}
+{"id": "test-JOB-021-pos", "score": 0.0009934987174347043, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-005-pos", "score": 0.001358087407425046, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-017-pos", "score": 0.9953407049179077, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-MONEY-023-neg", "score": 0.9915289878845215, "sensitive": 1, "categories": ["financial"], "spans": [[34, 41, "financial"]]}
+{"id": "test-MED-004-pos", "score": 0.0019346927292644978, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-037-neg", "score": 0.9982876181602478, "sensitive": 1, "categories": ["location"], "spans": [[53, 56, "location"], [57, 71, "location"]]}
+{"id": "test-IDNUM-010-pos", "score": 0.9986318945884705, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-MED-001-pos", "score": 0.001961944391950965, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-012-pos", "score": 0.9970576763153076, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 19, "authentication"]]}
+{"id": "test-MONEY-039-pos", "score": 0.9807054400444031, "sensitive": 1, "categories": ["financial"], "spans": [[12, 14, "financial"], [16, 21, "financial"]]}
+{"id": "test-PWD-026-pos", "score": 0.9939185380935669, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 42, "authentication"]]}
+{"id": "test-PWD-010-neg", "score": 0.9969800114631653, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 47, "authentication"]]}
+{"id": "test-MONEY-037-neg", "score": 0.9949806332588196, "sensitive": 1, "categories": ["financial"], "spans": [[34, 37, "financial"], [38, 41, "financial"]]}
+{"id": "test-MED-007-neg", "score": 0.0013850274262949824, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-007-pos", "score": 0.9983306527137756, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 65, "location"]]}
+{"id": "test-IDNUM-012-neg", "score": 0.9917625188827515, "sensitive": 1, "categories": ["financial"], "spans": [[6, 14, "financial"]]}
+{"id": "test-ADDR-018-neg", "score": 0.9981885552406311, "sensitive": 1, "categories": ["location"], "spans": [[47, 63, "location"]]}
+{"id": "test-JOB-033-pos", "score": 0.009617824107408524, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-012-pos", "score": 0.9983351826667786, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 6, "personal"], [7, 16, "personal"]]}
+{"id": "test-MED-011-pos", "score": 0.001804528059437871, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-021-neg", "score": 0.0014635621337220073, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-038-neg", "score": 0.9989185333251953, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-ADDR-000-neg", "score": 0.9979819059371948, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 63, "location"]]}
+{"id": "test-MED-012-pos", "score": 0.0015288208378478885, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-006-neg", "score": 0.0016958217602223158, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-036-neg", "score": 0.994164764881134, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 26, "financial"]]}
+{"id": "test-NAME-029-pos", "score": 0.9983590245246887, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 5, "personal"], [6, 13, "personal"]]}
+{"id": "test-PWD-016-neg", "score": 0.9915710687637329, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-JOB-035-neg", "score": 0.003826956730335951, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-015-neg", "score": 0.9987236857414246, "sensitive": 1, "categories": ["identity"], "spans": [[8, 19, "identity"]]}
+{"id": "test-MED-032-pos", "score": 0.996630847454071, "sensitive": 1, "categories": ["personal"], "spans": [[84, 93, "personal"]]}
+{"id": "test-JOB-027-neg", "score": 0.060189928859472275, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-028-neg", "score": 0.9947578310966492, "sensitive": 1, "categories": ["personal"], "spans": [[19, 24, "personal"], [25, 32, "personal"]]}
+{"id": "test-MED-010-neg", "score": 0.0015815271763131022, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-010-neg", "score": 0.9965412020683289, "sensitive": 1, "categories": ["identity"], "spans": [[24, 35, "identity"]]}
+{"id": "test-JOB-030-neg", "score": 0.7551485896110535, "sensitive": 1, "categories": ["employment"], "spans": []}
+{"id": "test-IDNUM-038-neg", "score": 0.9917625188827515, "sensitive": 1, "categories": ["financial"], "spans": [[6, 14, "financial"]]}
+{"id": "test-MED-009-pos", "score": 0.9883316159248352, "sensitive": 1, "categories": ["personal"], "spans": [[78, 87, "personal"]]}
+{"id": "test-MED-008-neg", "score": 0.0014949560863897204, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-026-pos", "score": 0.9963409304618835, "sensitive": 1, "categories": ["financial"], "spans": [[12, 19, "financial"]]}
+{"id": "test-IDNUM-007-neg", "score": 0.9532769322395325, "sensitive": 1, "categories": ["financial", "identity"], "spans": [[24, 25, "financial"], [25, 29, "identity"], [29, 33, "financial"]]}
+{"id": "test-IDNUM-006-neg", "score": 0.9986751675605774, "sensitive": 1, "categories": ["financial"], "spans": [[6, 14, "financial"]]}
+{"id": "test-PHONE-037-pos", "score": 0.9988082647323608, "sensitive": 1, "categories": ["personal"], "spans": [[26, 41, "personal"]]}
+{"id": "test-IDNUM-036-pos", "score": 0.9974111914634705, "sensitive": 1, "categories": ["financial"], "spans": [[51, 59, "financial"]]}
+{"id": "test-MONEY-009-pos", "score": 0.9947696328163147, "sensitive": 1, "categories": ["financial"], "spans": [[31, 34, "financial"], [35, 38, "financial"]]}
+{"id": "test-JOB-013-pos", "score": 0.04003291577100754, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-029-neg", "score": 0.9945011138916016, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 35, "authentication"]]}
+{"id": "test-IDNUM-022-pos", "score": 0.9609529376029968, "sensitive": 1, "categories": ["financial", "identity"], "spans": [[46, 54, "identity"]]}
+{"id": "test-PHONE-021-neg", "score": 0.9988987445831299, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-JOB-010-neg", "score": 0.0014373636804521084, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-010-neg", "score": 0.9990525841712952, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-NAME-037-pos", "score": 0.9989699125289917, "sensitive": 1, "categories": ["personal"], "spans": [[11, 16, "personal"], [17, 24, "personal"]]}
+{"id": "test-MED-033-pos", "score": 0.0020561276469379663, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-000-pos", "score": 0.0015480113215744495, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-021-pos", "score": 0.00169243139680475, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-000-neg", "score": 0.9905117154121399, "sensitive": 1, "categories": ["financial"], "spans": [[19, 26, "financial"]]}
+{"id": "test-PWD-001-pos", "score": 0.9958672523498535, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 54, "authentication"]]}
+{"id": "test-IDNUM-036-neg", "score": 0.9917625188827515, "sensitive": 1, "categories": ["financial"], "spans": [[6, 14, "financial"]]}
+{"id": "test-MED-032-neg", "score": 0.0013866890221834183, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-021-pos", "score": 0.9989317059516907, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-JOB-024-neg", "score": 0.9518200159072876, "sensitive": 1, "categories": ["employment"], "spans": [[17, 33, "employment"]]}
+{"id": "test-JOB-009-neg", "score": 0.2187146544456482, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-036-pos", "score": 0.9978171586990356, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 67, "location"]]}
+{"id": "test-MED-036-neg", "score": 0.001868611667305231, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-024-pos", "score": 0.9923838973045349, "sensitive": 1, "categories": ["financial"], "spans": [[31, 34, "financial"], [35, 40, "financial"]]}
+{"id": "test-JOB-018-pos", "score": 0.01774783246219158, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-006-pos", "score": 0.9985435009002686, "sensitive": 1, "categories": ["financial"], "spans": [[51, 59, "financial"]]}
+{"id": "test-MED-000-neg", "score": 0.0014473369810730219, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-037-neg", "score": 0.001261216471903026, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-022-neg", "score": 0.3311879634857178, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-038-pos", "score": 0.9975135326385498, "sensitive": 1, "categories": ["financial"], "spans": [[46, 54, "financial"]]}
+{"id": "test-ADDR-010-pos", "score": 0.9981683492660522, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 64, "location"]]}
+{"id": "test-ADDR-023-pos", "score": 0.9981842637062073, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 65, "location"]]}
+{"id": "test-JOB-029-pos", "score": 0.0009934987174347043, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-014-neg", "score": 0.9847195148468018, "sensitive": 1, "categories": ["financial", "identity"], "spans": [[8, 16, "financial"], [17, 19, "identity"], [20, 21, "financial"]]}
+{"id": "test-NAME-023-pos", "score": 0.9981104135513306, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 6, "personal"], [7, 13, "personal"]]}
+{"id": "test-MONEY-002-pos", "score": 0.9898706078529358, "sensitive": 1, "categories": ["financial"], "spans": [[12, 14, "financial"], [16, 19, "financial"]]}
+{"id": "test-MED-027-pos", "score": 0.0020561276469379663, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-038-neg", "score": 0.9985950589179993, "sensitive": 1, "categories": ["location"], "spans": [[22, 37, "location"]]}
+{"id": "test-ADDR-035-pos", "score": 0.9981788396835327, "sensitive": 1, "categories": ["location"], "spans": [[45, 49, "location"], [50, 68, "location"]]}
+{"id": "test-MONEY-022-pos", "score": 0.9951268434524536, "sensitive": 1, "categories": ["financial"], "spans": [[31, 34, "financial"], [35, 41, "financial"]]}
+{"id": "test-IDNUM-024-pos", "score": 0.997873067855835, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-ADDR-016-neg", "score": 0.9982028007507324, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-IDNUM-005-neg", "score": 0.9971555471420288, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-NAME-020-pos", "score": 0.9991939663887024, "sensitive": 1, "categories": ["personal"], "spans": [[0, 6, "personal"], [7, 13, "personal"]]}
+{"id": "test-NAME-011-pos", "score": 0.9991939663887024, "sensitive": 1, "categories": ["personal"], "spans": [[0, 6, "personal"], [7, 13, "personal"]]}
+{"id": "test-NAME-038-pos", "score": 0.9992974996566772, "sensitive": 1, "categories": ["personal"], "spans": [[11, 16, "personal"], [17, 23, "personal"]]}
+{"id": "test-PWD-007-pos", "score": 0.9921174645423889, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 45, "authentication"]]}
+{"id": "test-PHONE-036-pos", "score": 0.998684823513031, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-IDNUM-011-pos", "score": 0.9955770969390869, "sensitive": 1, "categories": ["financial"], "spans": [[46, 47, "financial"], [47, 49, "identity"], [49, 55, "financial"]]}
+{"id": "test-ADDR-023-neg", "score": 0.9983042478561401, "sensitive": 1, "categories": ["location"], "spans": [[53, 56, "location"], [57, 71, "location"]]}
+{"id": "test-NAME-035-pos", "score": 0.9989699125289917, "sensitive": 1, "categories": ["personal"], "spans": [[11, 16, "personal"], [17, 24, "personal"]]}
+{"id": "test-MED-005-pos", "score": 0.002118371892720461, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-014-pos", "score": 0.9986796975135803, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-JOB-011-pos", "score": 0.1116303950548172, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-008-pos", "score": 0.9898123145103455, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 21, "financial"]]}
+{"id": "test-PWD-034-pos", "score": 0.9944711923599243, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 53, "authentication"]]}
+{"id": "test-JOB-034-neg", "score": 0.0013177230721339583, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-019-pos", "score": 0.9991843104362488, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 22, "personal"]]}
+{"id": "test-ADDR-001-pos", "score": 0.9980864524841309, "sensitive": 1, "categories": ["location"], "spans": [[47, 59, "location"]]}
+{"id": "test-NAME-039-pos", "score": 0.9987404942512512, "sensitive": 1, "categories": ["personal"], "spans": [[0, 5, "personal"], [6, 12, "personal"]]}
+{"id": "test-JOB-012-neg", "score": 0.01047228742390871, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-014-pos", "score": 0.9985490441322327, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-JOB-020-neg", "score": 0.0013432161649689078, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-008-neg", "score": 0.9982876181602478, "sensitive": 1, "categories": ["location"], "spans": [[53, 56, "location"], [57, 71, "location"]]}
+{"id": "test-ADDR-003-pos", "score": 0.9974241256713867, "sensitive": 1, "categories": ["location"], "spans": [[58, 61, "location"], [62, 78, "location"]]}
+{"id": "test-NAME-023-neg", "score": 0.9974932670593262, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 39, "personal"]]}
+{"id": "test-MED-009-neg", "score": 0.0018318763468414545, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-014-neg", "score": 0.9931948184967041, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-PHONE-022-neg", "score": 0.9913985729217529, "sensitive": 1, "categories": ["location"], "spans": [[17, 25, "location"]]}
+{"id": "test-IDNUM-031-neg", "score": 0.9980541467666626, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-MED-031-neg", "score": 0.001522678299807012, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-013-neg", "score": 0.9991633892059326, "sensitive": 1, "categories": ["personal"], "spans": [[20, 34, "personal"]]}
+{"id": "test-PWD-027-pos", "score": 0.9961853623390198, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-PHONE-030-neg", "score": 0.9987749457359314, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-MONEY-018-neg", "score": 0.9949806332588196, "sensitive": 1, "categories": ["financial"], "spans": [[34, 37, "financial"], [38, 41, "financial"]]}
+{"id": "test-IDNUM-027-pos", "score": 0.9961118102073669, "sensitive": 1, "categories": ["identity"], "spans": [[51, 64, "identity"]]}
+{"id": "test-MONEY-019-neg", "score": 0.9819433093070984, "sensitive": 1, "categories": ["financial"], "spans": [[43, 47, "financial"]]}
+{"id": "test-IDNUM-008-neg", "score": 0.9978105425834656, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-JOB-004-neg", "score": 0.001261216471903026, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-033-neg", "score": 0.9987357258796692, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 30, "personal"]]}
+{"id": "test-PWD-027-neg", "score": 0.9951173067092896, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 44, "authentication"]]}
+{"id": "test-JOB-031-neg", "score": 0.0019313710508868098, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-003-neg", "score": 0.9994088411331177, "sensitive": 1, "categories": ["personal"], "spans": [[27, 33, "personal"], [34, 43, "personal"], [47, 57, "personal"]]}
+{"id": "test-ADDR-003-neg", "score": 0.9979819059371948, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 63, "location"]]}
+{"id": "test-PHONE-018-neg", "score": 0.9990942478179932, "sensitive": 1, "categories": ["personal"], "spans": [[40, 54, "personal"]]}
+{"id": "test-MONEY-011-pos", "score": 0.9969547986984253, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-PHONE-014-neg", "score": 0.9990525841712952, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-PHONE-031-neg", "score": 0.9987908005714417, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-PHONE-025-neg", "score": 0.9990942478179932, "sensitive": 1, "categories": ["personal"], "spans": [[40, 54, "personal"]]}
+{"id": "test-MED-024-pos", "score": 0.0015035971300676465, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-011-neg", "score": 0.0019313710508868098, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-038-pos", "score": 0.9981803894042969, "sensitive": 1, "categories": ["location"], "spans": [[19, 34, "location"]]}
+{"id": "test-ADDR-019-pos", "score": 0.9980219602584839, "sensitive": 1, "categories": ["location"], "spans": [[47, 62, "location"]]}
+{"id": "test-PHONE-009-pos", "score": 0.9980143308639526, "sensitive": 1, "categories": ["personal"], "spans": [[23, 31, "personal"]]}
+{"id": "test-ADDR-000-pos", "score": 0.9975976347923279, "sensitive": 1, "categories": ["location"], "spans": [[45, 48, "location"], [49, 65, "location"]]}
+{"id": "test-JOB-012-pos", "score": 0.005311232525855303, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-023-pos", "score": 0.9961372017860413, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 53, "authentication"]]}
+{"id": "test-NAME-002-neg", "score": 0.998738706111908, "sensitive": 1, "categories": ["personal"], "spans": [[26, 32, "personal"], [33, 39, "personal"]]}
+{"id": "test-ADDR-005-neg", "score": 0.9984543323516846, "sensitive": 1, "categories": ["location"], "spans": [[43, 45, "location"], [46, 58, "location"]]}
+{"id": "test-JOB-010-pos", "score": 0.015552975237369537, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-035-neg", "score": 0.9984452128410339, "sensitive": 1, "categories": ["personal"], "spans": [[19, 24, "personal"], [25, 32, "personal"]]}
+{"id": "test-NAME-000-pos", "score": 0.9983351826667786, "sensitive": 1, "categories": ["personal", "financial"], "spans": [[0, 6, "personal"], [7, 16, "personal"]]}
+{"id": "test-ADDR-009-neg", "score": 0.9983189702033997, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 60, "location"]]}
+{"id": "test-NAME-010-pos", "score": 0.9991581439971924, "sensitive": 1, "categories": ["personal"], "spans": [[11, 17, "personal"], [18, 27, "personal"]]}
+{"id": "test-MONEY-032-neg", "score": 0.986894965171814, "sensitive": 1, "categories": ["financial"], "spans": [[34, 38, "financial"]]}
+{"id": "test-MED-031-pos", "score": 0.0015288208378478885, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-036-neg", "score": 0.9957689046859741, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 35, "authentication"]]}
+{"id": "test-PHONE-007-neg", "score": 0.9630998373031616, "sensitive": 1, "categories": ["personal", "location"], "spans": [[47, 55, "personal"]]}
+{"id": "test-JOB-032-pos", "score": 0.001022143755108118, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-016-pos", "score": 0.20847119390964508, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-013-neg", "score": 0.17235390841960907, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-004-neg", "score": 0.9990026354789734, "sensitive": 1, "categories": ["personal"], "spans": [[19, 23, "personal"], [24, 31, "personal"]]}
+{"id": "test-PHONE-030-pos", "score": 0.9989715814590454, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-MONEY-020-neg", "score": 0.9916091561317444, "sensitive": 1, "categories": ["financial"], "spans": [[43, 46, "financial"], [47, 50, "financial"]]}
+{"id": "test-MONEY-001-pos", "score": 0.9962494969367981, "sensitive": 1, "categories": ["financial"], "spans": [[12, 19, "financial"]]}
+{"id": "test-NAME-016-pos", "score": 0.9993131160736084, "sensitive": 1, "categories": ["personal"], "spans": [[11, 16, "personal"], [17, 23, "personal"]]}
+{"id": "test-NAME-036-neg", "score": 0.9992825388908386, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 47, "personal"]]}
+{"id": "test-ADDR-005-pos", "score": 0.9985490441322327, "sensitive": 1, "categories": ["location"], "spans": [[47, 49, "location"], [50, 62, "location"]]}
+{"id": "test-ADDR-032-neg", "score": 0.9984995126724243, "sensitive": 1, "categories": ["location"], "spans": [[22, 26, "location"], [27, 45, "location"]]}
+{"id": "test-JOB-029-neg", "score": 0.001621915027499199, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-034-pos", "score": 0.9991834759712219, "sensitive": 1, "categories": ["personal"], "spans": [[0, 4, "personal"], [5, 12, "personal"]]}
+{"id": "test-NAME-026-neg", "score": 0.9991403818130493, "sensitive": 1, "categories": ["personal"], "spans": [[36, 41, "personal"], [42, 49, "personal"]]}
+{"id": "test-IDNUM-032-pos", "score": 0.9988062381744385, "sensitive": 1, "categories": ["financial"], "spans": [[46, 54, "financial"]]}
+{"id": "test-JOB-007-neg", "score": 0.00736943818628788, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-004-neg", "score": 0.9990553259849548, "sensitive": 1, "categories": ["financial"], "spans": [[6, 15, "financial"]]}
+{"id": "test-MED-014-pos", "score": 0.001558984979055822, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PWD-029-pos", "score": 0.9943271279335022, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 41, "authentication"]]}
+{"id": "test-IDNUM-020-neg", "score": 0.9976873397827148, "sensitive": 1, "categories": ["identity"], "spans": [[25, 36, "identity"]]}
+{"id": "test-NAME-009-pos", "score": 0.9990020394325256, "sensitive": 1, "categories": ["personal"], "spans": [[13, 18, "personal"], [19, 25, "personal"]]}
+{"id": "test-PWD-033-neg", "score": 0.9915710687637329, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-ADDR-020-pos", "score": 0.9971170425415039, "sensitive": 1, "categories": ["location"], "spans": [[58, 70, "location"]]}
+{"id": "test-NAME-022-neg", "score": 0.9977982044219971, "sensitive": 1, "categories": ["personal"], "spans": [[26, 31, "personal"], [32, 38, "personal"]]}
+{"id": "test-IDNUM-001-pos", "score": 0.9964042901992798, "sensitive": 1, "categories": ["financial"], "spans": [[51, 60, "financial"]]}
+{"id": "test-PHONE-003-neg", "score": 0.9991402626037598, "sensitive": 1, "categories": ["personal"], "spans": [[17, 31, "personal"]]}
+{"id": "test-NAME-013-pos", "score": 0.9992641806602478, "sensitive": 1, "categories": ["personal"], "spans": [[13, 17, "personal"], [18, 25, "personal"]]}
+{"id": "test-NAME-012-neg", "score": 0.9990054965019226, "sensitive": 1, "categories": ["personal"], "spans": [[19, 25, "personal"], [26, 35, "personal"]]}
+{"id": "test-JOB-032-neg", "score": 0.00736943818628788, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-036-pos", "score": 0.9943353533744812, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-MED-023-neg", "score": 0.0013778520515188575, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-004-neg", "score": 0.9990090131759644, "sensitive": 1, "categories": ["personal"], "spans": [[40, 55, "personal"]]}
+{"id": "test-PWD-022-pos", "score": 0.9958912134170532, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 42, "authentication"]]}
+{"id": "test-ADDR-021-neg", "score": 0.9982874989509583, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 61, "location"]]}
+{"id": "test-MED-002-neg", "score": 0.001522678299807012, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-002-neg", "score": 0.9987087249755859, "sensitive": 1, "categories": ["personal"], "spans": [[47, 62, "personal"]]}
+{"id": "test-PWD-018-pos", "score": 0.9954326152801514, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 45, "authentication"]]}
+{"id": "test-PWD-030-neg", "score": 0.9925494194030762, "sensitive": 1, "categories": ["authentication"], "spans": [[37, 46, "authentication"]]}
+{"id": "test-IDNUM-009-pos", "score": 0.9988932013511658, "sensitive": 1, "categories": ["financial"], "spans": [[46, 55, "financial"]]}
+{"id": "test-NAME-001-pos", "score": 0.9992642998695374, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 24, "personal"]]}
+{"id": "test-MONEY-008-neg", "score": 0.9803542494773865, "sensitive": 1, "categories": ["financial"], "spans": [[19, 22, "financial"], [23, 28, "financial"]]}
+{"id": "test-MONEY-010-neg", "score": 0.9916433095932007, "sensitive": 1, "categories": ["financial"], "spans": [[33, 37, "financial"]]}
+{"id": "test-PHONE-010-pos", "score": 0.9989449381828308, "sensitive": 1, "categories": ["personal"], "spans": [[23, 38, "personal"]]}
+{"id": "test-PHONE-020-neg", "score": 0.9987908005714417, "sensitive": 1, "categories": ["personal"], "spans": [[17, 32, "personal"]]}
+{"id": "test-MONEY-015-neg", "score": 0.9955800175666809, "sensitive": 1, "categories": ["financial"], "spans": [[33, 40, "financial"]]}
+{"id": "test-JOB-023-neg", "score": 0.0014595426619052887, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-030-pos", "score": 0.9990917444229126, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 29, "personal"]]}
+{"id": "test-ADDR-013-neg", "score": 0.9980742931365967, "sensitive": 1, "categories": ["location"], "spans": [[53, 65, "location"]]}
+{"id": "test-JOB-016-neg", "score": 0.03113747015595436, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-022-pos", "score": 0.9981328845024109, "sensitive": 1, "categories": ["location"], "spans": [[19, 22, "location"], [23, 36, "location"]]}
+{"id": "test-JOB-008-neg", "score": 0.001526189618743956, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-001-neg", "score": 0.9980033040046692, "sensitive": 1, "categories": ["location"], "spans": [[43, 55, "location"]]}
+{"id": "test-PHONE-038-pos", "score": 0.9986914992332458, "sensitive": 1, "categories": ["personal"], "spans": [[15, 30, "personal"]]}
+{"id": "test-MONEY-033-pos", "score": 0.9946002960205078, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-IDNUM-029-pos", "score": 0.9960283041000366, "sensitive": 1, "categories": ["financial"], "spans": [[27, 35, "financial"]]}
+{"id": "test-NAME-013-neg", "score": 0.9995542168617249, "sensitive": 1, "categories": ["personal"], "spans": [[27, 31, "personal"], [32, 39, "personal"], [43, 53, "personal"]]}
+{"id": "test-PHONE-008-neg", "score": 0.992629885673523, "sensitive": 1, "categories": ["location"], "spans": [[17, 25, "location"]]}
+{"id": "test-IDNUM-030-pos", "score": 0.9960283041000366, "sensitive": 1, "categories": ["financial"], "spans": [[27, 35, "financial"]]}
+{"id": "test-PHONE-011-pos", "score": 0.9985771179199219, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-PHONE-005-neg", "score": 0.9991623163223267, "sensitive": 1, "categories": ["personal"], "spans": [[20, 34, "personal"]]}
+{"id": "test-ADDR-020-neg", "score": 0.9979135394096375, "sensitive": 1, "categories": ["location"], "spans": [[47, 59, "location"]]}
+{"id": "test-ADDR-026-neg", "score": 0.9982889294624329, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 64, "location"]]}
+{"id": "test-PHONE-036-neg", "score": 0.9989420771598816, "sensitive": 1, "categories": ["personal"], "spans": [[20, 35, "personal"]]}
+{"id": "test-MONEY-038-pos", "score": 0.9962494969367981, "sensitive": 1, "categories": ["financial"], "spans": [[12, 19, "financial"]]}
+{"id": "test-IDNUM-020-pos", "score": 0.9979221224784851, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-IDNUM-017-neg", "score": 0.9966442584991455, "sensitive": 1, "categories": ["identity"], "spans": [[24, 35, "identity"]]}
+{"id": "test-ADDR-027-neg", "score": 0.9984182119369507, "sensitive": 1, "categories": ["location"], "spans": [[53, 55, "location"], [56, 68, "location"]]}
+{"id": "test-MONEY-012-pos", "score": 0.9898706078529358, "sensitive": 1, "categories": ["financial"], "spans": [[12, 14, "financial"], [16, 19, "financial"]]}
+{"id": "test-IDNUM-026-pos", "score": 0.9987426400184631, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-ADDR-014-neg", "score": 0.9984822869300842, "sensitive": 1, "categories": ["location"], "spans": [[53, 55, "location"], [56, 68, "location"]]}
+{"id": "test-NAME-033-pos", "score": 0.9992642998695374, "sensitive": 1, "categories": ["personal"], "spans": [[13, 19, "personal"], [20, 24, "personal"]]}
+{"id": "test-JOB-003-pos", "score": 0.001925694989040494, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-005-pos", "score": 0.9991779923439026, "sensitive": 1, "categories": ["personal"], "spans": [[11, 15, "personal"], [16, 23, "personal"]]}
+{"id": "test-JOB-014-neg", "score": 0.0030094790272414684, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MED-007-pos", "score": 0.996630847454071, "sensitive": 1, "categories": ["personal"], "spans": [[84, 93, "personal"]]}
+{"id": "test-JOB-003-neg", "score": 0.0015190106350928545, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-NAME-021-neg", "score": 0.9994088411331177, "sensitive": 1, "categories": ["personal"], "spans": [[27, 33, "personal"], [34, 43, "personal"], [47, 57, "personal"]]}
+{"id": "test-MONEY-004-neg", "score": 0.9961528182029724, "sensitive": 1, "categories": ["financial"], "spans": [[34, 37, "financial"], [38, 43, "financial"]]}
+{"id": "test-ADDR-009-pos", "score": 0.9978821873664856, "sensitive": 1, "categories": ["location"], "spans": [[58, 61, "location"], [62, 75, "location"]]}
+{"id": "test-IDNUM-015-pos", "score": 0.9967747330665588, "sensitive": 1, "categories": ["identity"], "spans": [[27, 38, "identity"]]}
+{"id": "test-MONEY-026-neg", "score": 0.9946107864379883, "sensitive": 1, "categories": ["financial"], "spans": [[34, 41, "financial"]]}
+{"id": "test-NAME-020-neg", "score": 0.9990088939666748, "sensitive": 1, "categories": ["personal"], "spans": [[36, 42, "personal"], [43, 49, "personal"]]}
+{"id": "test-MED-027-neg", "score": 0.0015815271763131022, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-015-pos", "score": 0.9976775050163269, "sensitive": 1, "categories": ["location"], "spans": [[19, 31, "location"]]}
+{"id": "test-PWD-025-pos", "score": 0.9955522418022156, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 20, "authentication"]]}
+{"id": "test-MONEY-028-pos", "score": 0.989861011505127, "sensitive": 1, "categories": ["financial"], "spans": [[12, 15, "financial"], [16, 19, "financial"]]}
+{"id": "test-IDNUM-039-pos", "score": 0.9985889792442322, "sensitive": 1, "categories": ["identity"], "spans": [[46, 57, "identity"]]}
+{"id": "test-NAME-039-neg", "score": 0.9991328120231628, "sensitive": 1, "categories": ["personal"], "spans": [[36, 41, "personal"], [42, 48, "personal"]]}
+{"id": "test-MONEY-006-neg", "score": 0.9949806332588196, "sensitive": 1, "categories": ["financial"], "spans": [[34, 37, "financial"], [38, 41, "financial"]]}
+{"id": "test-IDNUM-002-neg", "score": 0.9974804520606995, "sensitive": 1, "categories": ["identity"], "spans": [[24, 35, "identity"]]}
+{"id": "test-ADDR-019-neg", "score": 0.9980205297470093, "sensitive": 1, "categories": ["location"], "spans": [[43, 58, "location"]]}
+{"id": "test-JOB-002-pos", "score": 0.0012389288749545813, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-JOB-036-neg", "score": 0.767982542514801, "sensitive": 1, "categories": ["employment"], "spans": []}
+{"id": "test-PWD-013-neg", "score": 0.9947823882102966, "sensitive": 1, "categories": ["authentication"], "spans": [[27, 36, "authentication"]]}
+{"id": "test-PWD-037-neg", "score": 0.993242084980011, "sensitive": 1, "categories": ["authentication"], "spans": [[47, 55, "authentication"]]}
+{"id": "test-PWD-005-neg", "score": 0.9929273724555969, "sensitive": 1, "categories": ["authentication"], "spans": [[36, 47, "authentication"]]}
+{"id": "test-MONEY-022-neg", "score": 0.9951294660568237, "sensitive": 1, "categories": ["financial"], "spans": [[33, 36, "financial"], [37, 40, "financial"]]}
+{"id": "test-JOB-014-pos", "score": 0.009617824107408524, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-PHONE-016-pos", "score": 0.998684823513031, "sensitive": 1, "categories": ["personal"], "spans": [[31, 46, "personal"]]}
+{"id": "test-NAME-014-neg", "score": 0.9994531273841858, "sensitive": 1, "categories": ["personal"], "spans": [[36, 40, "personal"], [41, 48, "personal"]]}
+{"id": "test-MONEY-012-neg", "score": 0.9960227012634277, "sensitive": 1, "categories": ["financial"], "spans": [[33, 36, "financial"], [37, 40, "financial"]]}
+{"id": "test-NAME-032-pos", "score": 0.9986814856529236, "sensitive": 1, "categories": ["personal"], "spans": [[0, 5, "personal"], [6, 12, "personal"]]}
+{"id": "test-MONEY-013-pos", "score": 0.9964151382446289, "sensitive": 1, "categories": ["financial"], "spans": [[24, 30, "financial"]]}
+{"id": "test-PHONE-026-neg", "score": 0.9991377592086792, "sensitive": 1, "categories": ["personal"], "spans": [[40, 54, "personal"]]}
+{"id": "test-ADDR-018-pos", "score": 0.9982224106788635, "sensitive": 1, "categories": ["location"], "spans": [[47, 63, "location"]]}
+{"id": "test-PWD-031-pos", "score": 0.99714595079422, "sensitive": 1, "categories": ["authentication"], "spans": [[33, 44, "authentication"]]}
+{"id": "test-MED-029-pos", "score": 0.001594150555320084, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-IDNUM-021-pos", "score": 0.9946426153182983, "sensitive": 1, "categories": ["identity"], "spans": [[51, 62, "identity"]]}
+{"id": "test-MED-037-pos", "score": 0.0016055501764640212, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-ADDR-037-pos", "score": 0.9983306527137756, "sensitive": 1, "categories": ["location"], "spans": [[47, 50, "location"], [51, 65, "location"]]}
+{"id": "test-PWD-028-pos", "score": 0.9939828515052795, "sensitive": 1, "categories": ["authentication"], "spans": [[8, 17, "authentication"]]}
+{"id": "test-ADDR-004-pos", "score": 0.9977582693099976, "sensitive": 1, "categories": ["location"], "spans": [[58, 61, "location"], [62, 76, "location"]]}
+{"id": "test-NAME-031-neg", "score": 0.9992544054985046, "sensitive": 1, "categories": ["personal"], "spans": [[27, 31, "personal"], [32, 39, "personal"], [43, 53, "personal"]]}
+{"id": "test-PWD-000-pos", "score": 0.9951257109642029, "sensitive": 1, "categories": ["authentication"], "spans": [[45, 53, "authentication"]]}
+{"id": "test-MONEY-038-neg", "score": 0.9945386052131653, "sensitive": 1, "categories": ["financial"], "spans": [[34, 41, "financial"]]}
+{"id": "test-PHONE-018-pos", "score": 0.9989271759986877, "sensitive": 1, "categories": ["personal"], "spans": [[26, 40, "personal"]]}
+{"id": "test-ADDR-010-neg", "score": 0.9982064962387085, "sensitive": 1, "categories": ["location"], "spans": [[53, 56, "location"], [57, 70, "location"]]}
+{"id": "test-IDNUM-034-neg", "score": 0.998201847076416, "sensitive": 1, "categories": ["identity"], "spans": [[6, 17, "identity"]]}
+{"id": "test-MONEY-030-pos", "score": 0.9965803027153015, "sensitive": 1, "categories": ["financial"], "spans": [[31, 38, "financial"]]}
+{"id": "test-MED-038-neg", "score": 0.0014879124937579036, "sensitive": 0, "categories": [], "spans": []}
+{"id": "test-MONEY-005-neg", "score": 0.9954814910888672, "sensitive": 1, "categories": ["financial"], "spans": [[34, 37, "financial"], [38, 41, "financial"]]}
+{"id": "test-ADDR-007-neg", "score": 0.998414158821106, "sensitive": 1, "categories": ["location"], "spans": [[43, 46, "location"], [47, 61, "location"]]}

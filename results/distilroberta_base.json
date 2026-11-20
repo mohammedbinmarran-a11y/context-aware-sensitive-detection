@@ -1,0 +1,157 @@
+{
+  "ai4privacy_test": {
+    "binary": {
+      "accuracy": 0.9919278252611586,
+      "precision": 0.9962616822429906,
+      "recall": 0.993167701863354,
+      "f1": 0.9947122861586314,
+      "confusion": [
+        [
+          980,
+          12
+        ],
+        [
+          22,
+          3198
+        ]
+      ]
+    },
+    "category": {
+      "micro_f1": 0.9833712166527097,
+      "macro_f1": 0.9838293151650888,
+      "per_category_f1": {
+        "personal": 0.9788321167883212,
+        "financial": 0.9858035207268597,
+        "identity": 0.9914367269267365,
+        "location": 0.9861325115562404,
+        "employment": 0.9819724284199364,
+        "authentication": 0.9787985865724381
+      }
+    },
+    "span": {
+      "precision": 0.9426406926406926,
+      "recall": 0.9274179236912156,
+      "f1": 0.934967349494588,
+      "per_category": {
+        "personal": {
+          "precision": 0.9528655597214784,
+          "recall": 0.9452709883103082,
+          "f1": 0.9490530808215524,
+          "support": 1882
+        },
+        "financial": {
+          "precision": 0.8871595330739299,
+          "recall": 0.8278867102396514,
+          "f1": 0.8564988730277986,
+          "support": 1377
+        },
+        "identity": {
+          "precision": 0.9865319865319865,
+          "recall": 0.9766666666666667,
+          "f1": 0.981574539363484,
+          "support": 600
+        },
+        "location": {
+          "precision": 0.9637912673056444,
+          "recall": 0.9689507494646681,
+          "f1": 0.9663641217298451,
+          "support": 934
+        },
+        "employment": {
+          "precision": 0.9431192660550459,
+          "recall": 0.9771863117870723,
+          "f1": 0.9598506069094305,
+          "support": 526
+        },
+        "authentication": {
+          "precision": 0.9617834394904459,
+          "recall": 0.9556962025316456,
+          "f1": 0.9587301587301587,
+          "support": 316
+        }
+      }
+    },
+    "ms_per_sentence": 32.337545159875155
+  },
+  "contextual_test": {
+    "binary": {
+      "accuracy": 0.509375,
+      "precision": 0.5060728744939271,
+      "recall": 0.78125,
+      "f1": 0.6142506142506142,
+      "confusion": [
+        [
+          76,
+          244
+        ],
+        [
+          70,
+          250
+        ]
+      ]
+    },
+    "category": {
+      "micro_f1": 0.5441354292623942,
+      "macro_f1": 0.4292062530208266,
+      "per_category_f1": {
+        "personal": 0.6504065040650406,
+        "financial": 0.4968944099378882,
+        "medical": 0.0,
+        "identity": 0.5555555555555556,
+        "location": 0.6349206349206349,
+        "employment": 0.0,
+        "authentication": 0.6666666666666666
+      }
+    },
+    "span": {
+      "precision": 0.19854014598540146,
+      "recall": 0.425,
+      "f1": 0.27064676616915423,
+      "per_category": {
+        "personal": {
+          "precision": 0.15873015873015872,
+          "recall": 0.5,
+          "f1": 0.24096385542168675,
+          "support": 80
+        },
+        "financial": {
+          "precision": 0.09036144578313253,
+          "recall": 0.375,
+          "f1": 0.14563106796116504,
+          "support": 40
+        },
+        "medical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 40
+        },
+        "identity": {
+          "precision": 0.4716981132075472,
+          "recall": 0.625,
+          "f1": 0.5376344086021505,
+          "support": 40
+        },
+        "location": {
+          "precision": 0.12030075187969924,
+          "recall": 0.4,
+          "f1": 0.18497109826589597,
+          "support": 40
+        },
+        "employment": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 40
+        },
+        "authentication": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 40
+        }
+      }
+    },
+    "ms_per_sentence": 16.07980504631996
+  }
+}

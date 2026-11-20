@@ -1,0 +1,60 @@
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 37056.04it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: /home/claude/models/distilroberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+train 11316  val 1687
+ep 0 step 50/2124 loss 1.4654 3.4 min
+ep 0 step 100/2124 loss 0.9192 4.5 min
+ep 0 step 150/2124 loss 0.5762 5.5 min
+ep 0 step 200/2124 loss 0.0989 6.6 min
+ep 0 step 250/2124 loss 0.4699 7.7 min
+ep 0 step 300/2124 loss 0.0958 8.8 min
+ep 0 step 350/2124 loss 0.2661 9.9 min
+ep 0 step 400/2124 loss 0.0724 11.0 min
+ep 0 step 450/2124 loss 0.1124 12.1 min
+ep 0 step 500/2124 loss 0.1009 13.1 min
+ep 0 step 550/2124 loss 0.2661 14.1 min
+ep 0 step 600/2124 loss 0.0998 15.2 min
+ep 0 step 650/2124 loss 0.0362 16.4 min
+ep 0 step 700/2124 loss 0.0349 17.3 min
+epoch 0: val binary F1 0.9892  cat macro 0.9435  span F1 0.8799
+ep 1 step 750/2124 loss 0.0178 0.8 min
+ep 1 step 800/2124 loss 0.0894 1.9 min
+ep 1 step 850/2124 loss 0.1616 2.9 min
+ep 1 step 900/2124 loss 0.1671 3.8 min
+ep 1 step 950/2124 loss 0.0663 5.0 min
+ep 1 step 1000/2124 loss 0.1586 5.9 min
+ep 1 step 1050/2124 loss 0.0277 6.9 min
+ep 1 step 1100/2124 loss 0.0178 7.9 min
+ep 1 step 1150/2124 loss 0.0091 8.9 min
+ep 1 step 1200/2124 loss 0.0197 9.9 min
+ep 1 step 1250/2124 loss 0.0096 10.9 min
+ep 1 step 1300/2124 loss 0.1028 11.9 min
+ep 1 step 1350/2124 loss 0.0703 12.9 min
+ep 1 step 1400/2124 loss 0.1247 13.9 min
+epoch 1: val binary F1 0.9954  cat macro 0.9706  span F1 0.9179
+ep 2 step 1450/2124 loss 0.0088 0.7 min
+ep 2 step 1500/2124 loss 0.0339 1.7 min
+ep 2 step 1550/2124 loss 0.0193 2.7 min
+ep 2 step 1600/2124 loss 0.0099 3.8 min
+ep 2 step 1650/2124 loss 0.0294 4.8 min
+ep 2 step 1700/2124 loss 0.0100 5.8 min
+ep 2 step 1750/2124 loss 0.0233 6.7 min
+ep 2 step 1800/2124 loss 0.0101 7.9 min
+ep 2 step 1850/2124 loss 0.0027 8.9 min
+ep 2 step 1900/2124 loss 0.0028 10.0 min
+ep 2 step 1950/2124 loss 0.1638 11.2 min
+ep 2 step 2000/2124 loss 0.0094 12.2 min
+ep 2 step 2050/2124 loss 0.0074 13.3 min
+ep 2 step 2100/2124 loss 0.0044 14.3 min
+epoch 2: val binary F1 0.9946  cat macro 0.9787  span F1 0.9302

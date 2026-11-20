@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 6382.68it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: /home/claude/models/distilroberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+distilroberta_ctx_seed2 ai4privacy_test: acc 0.991 F1 0.994 span F1 0.931
+distilroberta_ctx_seed2 contextual_test: acc 0.822 F1 0.825 span F1 0.526
